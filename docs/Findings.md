@@ -9,7 +9,6 @@ Every number here comes from a query saved in this repo.
 - This doesn't show that Medicare Advantage causes longer stays. Illness and severity aren't compared yet (see query 06).
 - Check: stays for all payers add up to 755,994.
 
-
 ## 02. Hospitals with the most extra days (`sql/02_extra_days_by_hospital.sql`)
 
 Private insurer stays only, for hospitals with 500 or more of them. "Expected" is the state average for the same illness and severity.
@@ -26,3 +25,18 @@ Private insurer stays only, for hospitals with 500 or more of them. "Expected" i
 - Decision: Michiana is a mental health hospital, so it is kept but reported separately.
 - Check: before the 500-stay filter, actual and expected days match across the state, apart from rounding.
 - This shows where stays run long, not why.
+
+## 03. Does the ranking hold up? (`sql/03_ranking_check.sql`)
+
+- The top 5 stays the same, in the same order, with cutoffs of 300, 500 and 1,000 stays, and without rows averaging over 90 days.
+- With a 1,000-stay cutoff, hospital 490 (808 stays) leaves the top 10.
+- Without the very long stays, only 6th and 7th place swap. Riley drops from 6,986 to 4,917 extra days, so a small number of very long stays drives much of its total.
+
+## 04. Illnesses behind the extra days (`sql/04_illnesses_at_top_hospitals.sql`)
+
+Top 5 hospitals from query 02, counting only illnesses with 30 or more stays at the hospital.
+
+- Septicemia is the number 1 source of extra days at all four general hospitals: IU Health Methodist 1,608, Ascension St. Vincent 1,529, Southlake 1,091 and IU Health University 861.
+- Together that is 5,089 of their 39,815 extra days (about 13%), so no single illness explains most of the problem.
+- Southlake has the most extra days per septicemia stay: 4.49.
+- Michiana is different: depressive disorders (4,414) and impulse control disorders (3,512) make up about 98% of its 8,125 extra days.
