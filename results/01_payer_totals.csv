@@ -1,0 +1,13 @@
+PAYER_NAME,TOTAL_DAYS,TOTAL_STAYS,AVERAGE_STAY,SHARE_PCT
+"Medicare Advantage",1017484,183681,5.54,24.3
+"Traditional Medicare",923829,176805,5.23,23.4
+"Other Commercial",442711,102592,4.32,13.6
+"Anthem Commercial",391821,94621,4.14,12.5
+"Medicaid HIP",263521,54470,4.84,7.2
+"Medicaid Managed Care",250373,51593,4.85,6.8
+"Medicaid Fee for Service",218091,41809,5.22,5.5
+"Self Pay",89860,24465,3.67,3.2
+"Other Federal Government",61771,12434,4.97,1.6
+"Medicaid Out of State",70391,11898,5.92,1.6
+"Workers Compensation",10072,1575,6.39,0.2
+"No Charge",250,51,4.90,0.0

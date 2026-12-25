@@ -1,0 +1,26 @@
+HOSPITAL_ID,Hospital_Name,PAYER_NAME,TOTAL_STAYS,ACTUAL_DAYS,EXPECTED_DAYS,EXTRA_DAYS,EXTRA_PER_STAY
+1,"Indiana University Health University Hospital","Medicaid Managed Care",77,713,499.9360,213.0640,2.77
+1,"Indiana University Health University Hospital","Medicaid HIP",996,9149,7248.7153,1900.2847,1.91
+1,"Indiana University Health University Hospital","Medicare Advantage",2468,19603,15987.9855,3615.0145,1.46
+1,"Indiana University Health University Hospital","Anthem Commercial",1272,9824,8055.1634,1768.8366,1.39
+1,"Indiana University Health University Hospital","Other Commercial",2307,18757,17796.1540,960.8460,0.42
+456,"Michiana Behavioral Health","Medicaid Managed Care",187,7727,1249.1220,6477.8780,34.64
+456,"Michiana Behavioral Health","Anthem Commercial",20,216,115.8552,100.1448,5.01
+456,"Michiana Behavioral Health","Other Commercial",318,3126,1882.3277,1243.6723,3.91
+456,"Michiana Behavioral Health","Medicare Advantage",41,388,259.7050,128.2950,3.13
+456,"Michiana Behavioral Health","Medicaid HIP",678,4704,4529.1115,174.8885,0.26
+49,"Methodist Hospitals, Southlake Campus","Medicare Advantage",2824,22144,15025.9864,7118.0136,2.52
+49,"Methodist Hospitals, Southlake Campus","Other Commercial",668,3315,2907.2992,407.7008,0.61
+49,"Methodist Hospitals, Southlake Campus","Medicaid Managed Care",610,2608,2276.0757,331.9243,0.54
+49,"Methodist Hospitals, Southlake Campus","Medicaid HIP",897,4099,3629.7136,469.2864,0.52
+49,"Methodist Hospitals, Southlake Campus","Anthem Commercial",511,2352,2095.4139,256.5861,0.50
+53,"Indiana University Health Methodist Hospital","Medicaid Managed Care",377,3292,2619.3332,672.6668,1.78
+53,"Indiana University Health Methodist Hospital","Medicaid HIP",2169,17393,14890.9311,2502.0689,1.15
+53,"Indiana University Health Methodist Hospital","Medicare Advantage",6812,52140,44806.0201,7333.9799,1.08
+53,"Indiana University Health Methodist Hospital","Anthem Commercial",2238,15982,14830.0809,1151.9191,0.51
+53,"Indiana University Health Methodist Hospital","Other Commercial",3226,22571,23740.3102,-1169.3102,-0.36
+55,"Ascension St. Vincent Hospital Indianapolis","Medicaid HIP",2604,16914,14253.1081,2660.8919,1.02
+55,"Ascension St. Vincent Hospital Indianapolis","Medicare Advantage",7621,51826,45032.9930,6793.0070,0.89
+55,"Ascension St. Vincent Hospital Indianapolis","Medicaid Managed Care",3324,25195,22405.4506,2789.5494,0.84
+55,"Ascension St. Vincent Hospital Indianapolis","Anthem Commercial",4048,22938,22346.8887,591.1113,0.15
+55,"Ascension St. Vincent Hospital Indianapolis","Other Commercial",5443,27771,28323.1090,-552.1090,-0.10

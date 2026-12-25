@@ -1,0 +1,16 @@
+HOSPITAL_ID,Hospital_Name,APRDRG,ILLNESS,TOTAL_STAYS,EXTRA_DAYS,EXTRA_PER_STAY,RN
+1,"Indiana University Health University Hospital",720,"Septicemia and disseminated infections",356,861,2.42,1
+1,"Indiana University Health University Hospital",282,"Disorders of pancreas except malignancy",247,428,1.73,2
+1,"Indiana University Health University Hospital",220,"Major stomach, esophageal and duodenal procedures",173,357,2.06,3
+456,"Michiana Behavioral Health",751,"Depressive disorders",622,4414,7.10,1
+456,"Michiana Behavioral Health",758,"Disorders of impulse control & development",523,3512,6.72,2
+456,"Michiana Behavioral Health",753,"Bipolar disorders",34,90,2.65,3
+49,"Methodist Hospitals, Southlake Campus",720,"Septicemia and disseminated infections",243,1091,4.49,1
+49,"Methodist Hospitals, Southlake Campus",194,"Heart failure",307,491,1.60,2
+49,"Methodist Hospitals, Southlake Campus",469,"Acute kidney injury",129,342,2.65,3
+53,"Indiana University Health Methodist Hospital",720,"Septicemia and disseminated infections",782,1608,2.06,1
+53,"Indiana University Health Methodist Hospital",710,"Infections and parasitic diseases including HIV with O.R. procedure",236,833,3.53,2
+53,"Indiana University Health Methodist Hospital",192,"Cardiac catheterization for other non-coronary conditions",227,808,3.56,3
+55,"Ascension St. Vincent Hospital Indianapolis",720,"Septicemia and disseminated infections",1052,1529,1.45,1
+55,"Ascension St. Vincent Hospital Indianapolis",710,"Infections and parasitic diseases including HIV with O.R. procedure",255,784,3.07,2
+55,"Ascension St. Vincent Hospital Indianapolis",560,"Vaginal delivery",1513,733,0.48,3

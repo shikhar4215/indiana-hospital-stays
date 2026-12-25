@@ -1,0 +1,98 @@
+HOSPITAL_ID,Hospital_Name,TOTAL_STAYS,ACTUAL_DAYS,EXPECTED_DAYS,EXTRA_DAYS,EXTRA_PER_STAY,RN
+55,"Ascension St. Vincent Hospital Indianapolis",23040,144644,132362,12282,1,1
+53,"Indiana University Health Methodist Hospital",14822,111378,100887,10491,1,2
+49,"Methodist Hospitals, Southlake Campus",5510,34518,25934,8584,2,3
+1,"Indiana University Health University Hospital",7120,58046,49588,8458,1,4
+456,"Michiana Behavioral Health",1244,16161,8036,8125,7,5
+62,"Riley Hospital for Children at Indiana University Health",7690,54434,47448,6986,1,6
+139,"Community Hospital North",19901,99095,93893,5202,0,7
+26,"Encompass Health Deaconess Rehabilitation Hospital",1243,15286,12017,3269,3,8
+490,"Community Rehabilitation Hospital North",808,9710,7321,2389,3,9
+38,"Methodist Hospitals, Northlake Campus",3764,19610,17448,2162,1,10
+141,"Valle Vista Health System",1698,11609,9626,1983,1,11
+81,"Indiana University Health Ball Memorial Hospital",9031,49369,47535,1834,0,12
+459,"Rehabilitation Hospital of Indiana",872,11711,9942,1769,2,13
+458,"Bloomington Meadows Hospital",1934,13159,11447,1712,1,14
+51,"Eskenazi Health - Sidney & Lois Eskenazi Hospital",9929,54303,52911,1392,0,15
+113,"Northwest Health-Porter",8240,36994,35707,1287,0,16
+153,"Wellstone Regional Hospital",2039,14012,12851,1161,1,17
+138,"Community Hospital East",7948,40321,39177,1144,0,18
+82,"Community Hospital (Munster)",10334,50390,49368,1022,0,19
+146,"Ascension St. Vincent Stress Center",1715,10706,9704,1002,1,20
+152,"Indiana University Health West Hospital",6097,29540,28791,749,0,21
+89,"The Women's Hospital",5914,20700,19993,707,0,22
+11,"Indiana University Health Bloomington Hospital",8510,41533,40833,700,0,23
+111,"Ascension St. Vincent Heart Center",2618,14167,13560,607,0,24
+137,"Community Hospital South",8211,34506,33926,580,0,25
+65,"Witham Health Services",1847,7930,7595,335,0,26
+45,"St. Mary Medical Center",6064,28414,28372,42,0,27
+97,"Woodlawn Hospital",537,1562,1559,3,0,28
+87,"Community Hospital Anderson",4691,19965,20010,-45,0,29
+64,"Northwest Health-La Porte",3959,15568,15633,-65,0,30
+4,"Cameron Hospital",859,2834,2990,-156,0,31
+124,"Riverview Health",2192,8797,8960,-163,0,32
+114,"Good Samaritan",2768,11937,12113,-176,0,33
+18,"Franciscan Health Crawfordsville",671,2774,3010,-236,0,34
+32,"Parkview Hospital Randallia",7439,37659,37942,-283,0,35
+8,"Margaret Mary Health",940,2569,2876,-307,0,36
+42,"Decatur County Memorial Hospital",799,2400,2711,-311,0,37
+67,"Parkview Logansport Hospital",1039,2560,2919,-359,0,38
+441,"Deaconess Cross Pointe Center",799,3761,4130,-369,0,39
+101,"Schneck Medical Center",1743,6047,6490,-443,0,40
+7,"Indiana University Health Bedford Hospital",907,3526,4001,-475,-1,41
+20,"Adams Memorial Hospital",662,2023,2504,-481,-1,42
+69,"Parkview LaGrange Hospital",580,2109,2592,-483,-1,43
+85,"Henry Community Health",1119,3379,3873,-494,0,44
+119,"Daviess Community Hospital",876,2692,3203,-511,-1,45
+28,"Ascension St. Vincent Evansville",9523,43390,43940,-550,0,46
+151,"Community Heart and Vascular Hospital Shadeland Ave",2990,15116,15692,-576,0,47
+31,"Lutheran Hospital of Indiana",14062,68973,69571,-598,0,48
+158,"Monroe Hospital",573,1911,2568,-657,-1,49
+21,"Franciscan Health Dyer",3448,16065,16742,-677,0,50
+170,"Indiana University Health Saxony Hospital",1130,4341,5072,-731,-1,51
+3,"Ascension St. Vincent Anderson",3762,17794,18532,-738,0,52
+154,"OrthoIndy Hospital",623,1144,1976,-832,-1,53
+99,"Johnson Memorial Health",1475,3959,4794,-835,-1,54
+171,"Ascension St. Vincent Fishers",1310,3267,4214,-947,-1,55
+70,"Norton King's Daughters' Health",1393,4422,5412,-990,-1,56
+71,"Marion General Hospital",2961,11114,12107,-993,0,57
+109,"Union Hospital",10078,45045,46176,-1131,0,58
+116,"Parkview Wabash Hospital",826,2512,3655,-1143,-1,59
+160,"Franciscan Health Munster",2349,10507,11670,-1163,0,60
+25,"Franciscan Health Crown Point",6466,27361,28549,-1188,0,61
+77,"Franciscan Health Michigan City",3880,16417,17611,-1194,0,62
+155,"Indiana University Health North Hospital",7339,27842,29080,-1238,0,63
+143,"Ascension St. Vincent Carmel",6143,19295,20553,-1258,0,64
+176,"Parkview Kosciusko Hospital",1215,2893,4196,-1303,-1,65
+34,"St. Elizabeth Dearborn",1368,5710,7020,-1310,-1,66
+50,"Parkview Whitley Hospital",983,2623,3978,-1355,-1,67
+83,"Parkview DeKalb Hospital",1033,2782,4232,-1450,-1,68
+33,"Lutheran Downtown",1527,5037,6564,-1527,-1,69
+79,"Franciscan Health Mooresville",1438,4567,6132,-1565,-1,70
+22,"St. Catherine Hospital, Inc.",3500,18708,20299,-1591,0,71
+166,"The Orthopedic Hospital of Lutheran Health Network",1122,2928,4544,-1616,-1,72
+102,"Major Hospital",2030,7030,8653,-1623,-1,73
+48,"Parkview Huntington Hospital",1833,4265,5896,-1631,-1,74
+117,"Lutheran Kosciusko Hospital",2978,9004,10644,-1640,-1,75
+2,"Hancock Regional Hospital",2384,7270,9049,-1779,-1,76
+59,"Ascension St. Vincent Kokomo",3823,14420,16223,-1803,0,77
+58,"Parkview Noble Hospital",1823,4107,6147,-2040,-1,78
+105,"Mishawaka Medical Center",7487,31923,34114,-2191,0,79
+110,"Hendricks Regional Health",4859,16446,18695,-2249,0,80
+60,"Franciscan Health Lafayette East",5468,21734,24113,-2379,0,81
+68,"Dupont Hospital",7753,23010,25524,-2514,0,82
+43,"Community Howard Regional Health",3244,13160,15802,-2642,-1,83
+63,"Franciscan Health Indianapolis",12808,65957,68689,-2732,0,84
+133,"Goshen Health",4071,12740,15509,-2769,-1,85
+134,"Baptist Health Floyd",10600,43607,46453,-2846,0,86
+103,"Memorial Hospital of South Bend",14226,66407,69349,-2942,0,87
+57,"Norton Clark Hospital",5535,21575,24538,-2963,-1,88
+27,"Deaconess Midtown Hospital",8863,44743,47757,-3014,0,89
+37,"Deaconess Memorial Medical Center",3685,10343,13486,-3143,-1,90
+162,"Indiana University Health Arnett Hospital",7391,31038,34306,-3268,0,91
+23,"Elkhart General Hospital",8005,32572,36564,-3992,0,92
+125,"Parkview Regional Medical Center",25280,120541,124707,-4166,0,93
+756,"Deaconess Gateway Hospital",9958,46999,51421,-4422,0,94
+476,"Parkview Behavioral Health",3350,16584,21092,-4508,-1,95
+16,"Columbus Regional Hospital",5886,21692,26653,-4961,-1,96
+94,"Reid Health",7397,28479,33852,-5373,-1,97
