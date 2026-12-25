@@ -8,3 +8,21 @@ Every number here comes from a query saved in this repo.
 - Its average stay is 5.54 days, compared with 5.23 for Traditional Medicare.
 - This doesn't show that Medicare Advantage causes longer stays. Illness and severity aren't compared yet (see query 06).
 - Check: stays for all payers add up to 755,994.
+
+
+## 02. Hospitals with the most extra days (`sql/02_extra_days_by_hospital.sql`)
+
+Private insurer stays only, for hospitals with 500 or more of them. "Expected" is the state average for the same illness and severity.
+
+| Rank | Hospital                                      | Stays  | Extra days | Extra per stay |
+| ---- | --------------------------------------------- | ------ | ---------- | -------------- |
+| 1    | Ascension St. Vincent Hospital Indianapolis   | 23,040 | 12,282     | 0.53           |
+| 2    | Indiana University Health Methodist Hospital  | 14,822 | 10,491     | 0.71           |
+| 3    | Methodist Hospitals, Southlake Campus         | 5,510  | 8,584      | 1.56           |
+| 4    | Indiana University Health University Hospital | 7,120  | 8,458      | 1.19           |
+| 5    | Michiana Behavioral Health                    | 1,244  | 8,125      | 6.53           |
+
+- The largest hospitals lead on total extra days partly because of their size. Southlake has the most extra days per stay of the four general hospitals.
+- Decision: Michiana is a mental health hospital, so it is kept but reported separately.
+- Check: before the 500-stay filter, actual and expected days match across the state, apart from rounding.
+- This shows where stays run long, not why.
