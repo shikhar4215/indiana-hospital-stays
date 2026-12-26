@@ -61,3 +61,12 @@ All Indiana hospitals, same illness and severity, only where both groups have 30
 - The overall gap before matching was 0.31 days (query 01), so the mix of illnesses and severity doesn't explain it.
 - Not yet tested: whether the gap is bigger than chance (see the statistics notebook).
 - Limitation: this doesn't show why. The data has no age, discharge destination or approval delays.
+
+## 07. Michiana runs at twice the expected days, even against other mental health hospitals (`sql/07_mental_health_hospitals.sql`)
+
+Mental health hospitals = 90% or more of private stays in illness codes 740 to 776, with 500 or more private stays (7 hospitals). Counts their mental health stays only.
+
+- Michiana used 16,161 days when 8,036 were expected (ratio 2.01).
+- The other six range from 0.78 to 1.21, and together they are at 1.01, so being a mental health hospital doesn't explain Michiana's gap.
+- 1.00 means the state average for the same illness and severity.
+- Limitation: Michiana may offer longer programs or treat a different age group. The data can't show this, so it is a place to look first, not proof of a problem.
