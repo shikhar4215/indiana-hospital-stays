@@ -40,3 +40,24 @@ Top 5 hospitals from query 02, counting only illnesses with 30 or more stays at 
 - Together that is 5,089 of their 39,815 extra days (about 13%), so no single illness explains most of the problem.
 - Southlake has the most extra days per septicemia stay: 4.49.
 - Michiana is different: depressive disorders (4,414) and impulse control disorders (3,512) make up about 98% of its 8,125 extra days.
+
+## 05. Extra days by payer group (`sql/05_payer_groups_at_top_hospitals.sql`)
+
+Each payer group is compared with its own state average (version B), because Medicare Advantage patients are mostly older.
+
+- The four general hospitals run long for almost every private payer group. The exception is Other Commercial at IU Health Methodist, which is at normal (0.02 extra days per stay).
+- Medicare Advantage is the largest part: 23,661 of 39,144 extra days (about 60%), from 39% of the stays.
+- Southlake's Medicare Advantage stays run 2.43 days over normal. Its other groups are between 0.32 and 0.80.
+- Michiana: 187 Medicaid Managed Care stays account for 6,159 of its 8,271 extra days (about 74%).
+- Check: comparing with all private patients instead (version A) gives the same main story.
+- Limitation: the data has no patient age, so age differences inside a payer group can't be ruled out.
+
+## 06. Medicare Advantage patients stay longer than similar traditional Medicare patients (`sql/06_ma_vs_traditional.sql`)
+
+All Indiana hospitals, same illness and severity, only where both groups have 30 or more stays (603 comparisons).
+
+- Medicare Advantage stays were longer in 467 of 603 comparisons (77%).
+- Weighted by number of stays, the gap is 0.37 days per stay, or 64,485 extra days statewide.
+- The overall gap before matching was 0.31 days (query 01), so the mix of illnesses and severity doesn't explain it.
+- Not yet tested: whether the gap is bigger than chance (see the statistics notebook).
+- Limitation: this doesn't show why. The data has no age, discharge destination or approval delays.
