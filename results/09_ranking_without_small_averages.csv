@@ -1,0 +1,11 @@
+HOSPITAL_ID,Hospital_Name,TOTAL_STAYS,ACTUAL_DAYS,EXPECTED_DAYS,EXTRA_DAYS,EXTRA_PER_STAY,RN
+55,"Ascension St. Vincent Hospital Indianapolis",22622,137446,125630,11816,0.52,1
+53,"Indiana University Health Methodist Hospital",14577,108661,98438,10223,0.70,2
+49,"Methodist Hospitals, Southlake Campus",5466,34228,25631,8597,1.57,3
+456,"Michiana Behavioral Health",1244,16161,8036,8125,6.53,4
+1,"Indiana University Health University Hospital",6851,54264,46348,7916,1.16,5
+62,"Riley Hospital for Children at Indiana University Health",7397,45421,38815,6606,0.89,6
+139,"Community Hospital North",19759,96303,91070,5233,0.26,7
+26,"Encompass Health Deaconess Rehabilitation Hospital",1241,15260,11996,3264,2.63,8
+490,"Community Rehabilitation Hospital North",791,9540,7179,2361,2.98,9
+38,"Methodist Hospitals, Northlake Campus",3742,19388,17196,2192,0.59,10

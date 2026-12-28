@@ -70,3 +70,18 @@ Mental health hospitals = 90% or more of private stays in illness codes 740 to 7
 - The other six range from 0.78 to 1.21, and together they are at 1.01, so being a mental health hospital doesn't explain Michiana's gap.
 - 1.00 means the state average for the same illness and severity.
 - Limitation: Michiana may offer longer programs or treat a different age group. The data can't show this, so it is a place to look first, not proof of a problem.
+
+## 08. Base table for the dashboard (`sql/08_powerbi_base_table.sql`)
+
+No finding here. This table feeds the Power BI dashboard, with one row per hospital, payer group and illness.
+
+- 50,607 rows, 486,858 stays and 2,364,658 actual days, which matches the totals used in query 02.
+- It holds raw totals only. Ratios are calculated in Power BI, so they stay correct when someone filters.
+
+## 09. The top five hold up without shaky averages (`sql/09_ranking_without_small_averages.sql`)
+
+Some normal stays are based on fewer than 30 stays, so one hospital could be compared mostly with itself. This query leaves those averages out.
+
+- The same five hospitals stay on top. Michiana (8,125 extra days) and IU Health University (7,916) swap 4th and 5th place.
+- The biggest change among the top five is IU Health University, from 8,458 to 7,916 extra days.
+- So the ranking doesn't depend on small, unreliable averages.
