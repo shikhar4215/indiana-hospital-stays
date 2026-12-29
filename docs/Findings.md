@@ -190,3 +190,24 @@ Wilcoxon signed-rank test on 603 matched pairs. Each pair compares the average s
 - The gap is largest in days for the sickest patients. They also stay longer in general, so there is more room for a gap.
 
 **Limitation:** the test shows a real difference, not its cause. The data has no age, discharge destination or approval delays.
+
+---
+
+## 11. For Medicaid plans, Michiana has the most extra days
+
+*Query: `sql/11_medicaid_extra_days.sql`*
+
+Medicaid Managed Care and Medicaid HIP stays only, compared with the state average for the same Medicaid patients. Hospitals with 500 or more of these stays (56 hospitals).
+
+| Rank | Hospital | Type | Stays | Extra days | Extra per stay |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 1 | Michiana Behavioral Health | Mental health | 865 | 6,256 | 7.23 |
+| 2 | Ascension St. Vincent Hospital Indianapolis | General | 5,928 | 3,640 | 0.61 |
+| 3 | Indiana University Health Methodist Hospital | General | 2,546 | 2,240 | 0.88 |
+| 4 | Indiana University Health University Hospital | General | 1,073 | 1,681 | 1.57 |
+| 9 | Methodist Hospitals, Southlake Campus | General | 1,507 | 604 | 0.40 |
+
+- Southlake is 3rd for all private insurers but only 9th for Medicaid, so its problem is mostly Medicare Advantage.
+- The best place to start depends on which plans the insurer sells.
+
+**Limitation:** the data shows the payer group, not the insurance company. It can't show how many of these stays belong to any one insurer.

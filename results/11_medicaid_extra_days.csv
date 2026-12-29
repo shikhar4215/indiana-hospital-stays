@@ -1,0 +1,57 @@
+HOSPITAL_ID,Hospital_Name,TOTAL_STAYS,ACTUAL_DAYS,EXPECTED_DAYS,EXTRA_DAYS,EXTRA_PER_STAY,RN
+456,"Michiana Behavioral Health",865,12431,6175,6256,7.23,1
+55,"Ascension St. Vincent Hospital Indianapolis",5928,42109,38469,3640,0.61,2
+53,"Indiana University Health Methodist Hospital",2546,20685,18445,2240,0.88,3
+1,"Indiana University Health University Hospital",1073,9862,8181,1681,1.57,4
+51,"Eskenazi Health - Sidney & Lois Eskenazi Hospital",5039,27257,26433,824,0.16,5
+141,"Valle Vista Health System",1000,6921,6107,814,0.81,6
+28,"Ascension St. Vincent Evansville",2278,11609,10919,690,0.30,7
+458,"Bloomington Meadows Hospital",1331,9048,8410,638,0.48,8
+49,"Methodist Hospitals, Southlake Campus",1507,6707,6103,604,0.40,9
+62,"Riley Hospital for Children at Indiana University Health",1356,5221,4746,475,0.35,10
+11,"Indiana University Health Bloomington Hospital",1548,8326,7859,467,0.30,11
+81,"Indiana University Health Ball Memorial Hospital",1764,9095,8653,442,0.25,12
+153,"Wellstone Regional Hospital",1396,9955,9529,426,0.31,13
+125,"Parkview Regional Medical Center",3988,20502,20167,335,0.08,14
+113,"Northwest Health-Porter",1771,8055,7863,192,0.11,15
+146,"Ascension St. Vincent Stress Center",729,4414,4242,172,0.24,16
+89,"The Women's Hospital",1485,5795,5627,168,0.11,17
+138,"Community Hospital East",2763,13402,13252,150,0.05,18
+101,"Schneck Medical Center",621,2102,2020,82,0.13,19
+38,"Methodist Hospitals, Northlake Campus",1628,7572,7491,81,0.05,20
+137,"Community Hospital South",1920,6959,6894,65,0.03,21
+152,"Indiana University Health West Hospital",787,3456,3442,14,0.02,22
+139,"Community Hospital North",5722,30402,30407,-5,0.00,23
+155,"Indiana University Health North Hospital",604,2295,2307,-12,-0.02,24
+134,"Baptist Health Floyd",1967,7806,7841,-35,-0.02,25
+87,"Community Hospital Anderson",1162,4318,4433,-115,-0.10,26
+114,"Good Samaritan",820,3525,3658,-133,-0.16,27
+143,"Ascension St. Vincent Carmel",813,2627,2813,-186,-0.23,28
+110,"Hendricks Regional Health",748,2431,2638,-207,-0.28,29
+32,"Parkview Hospital Randallia",1888,7480,7693,-213,-0.11,30
+71,"Marion General Hospital",848,2735,2954,-219,-0.26,31
+64,"Northwest Health-La Porte",1212,3936,4175,-239,-0.20,32
+45,"St. Mary Medical Center",1048,4061,4393,-332,-0.32,33
+82,"Community Hospital (Munster)",1759,7539,7881,-342,-0.19,34
+63,"Franciscan Health Indianapolis",1028,4978,5336,-358,-0.35,35
+117,"Lutheran Kosciusko Hospital",618,1457,1851,-394,-0.64,36
+68,"Dupont Hospital",1841,5997,6396,-399,-0.22,37
+162,"Indiana University Health Arnett Hospital",1033,3957,4368,-411,-0.40,38
+756,"Deaconess Gateway Hospital",1172,6080,6538,-458,-0.39,39
+59,"Ascension St. Vincent Kokomo",1071,3591,4062,-471,-0.44,40
+57,"Norton Clark Hospital",1384,5594,6102,-508,-0.37,41
+102,"Major Hospital",525,1347,1862,-515,-0.98,42
+43,"Community Howard Regional Health",924,3803,4361,-558,-0.60,43
+33,"Lutheran Downtown",521,1565,2148,-583,-1.12,44
+3,"Ascension St. Vincent Anderson",1226,5262,5852,-590,-0.48,45
+133,"Goshen Health",1048,2559,3157,-598,-0.57,46
+27,"Deaconess Midtown Hospital",1639,8410,9058,-648,-0.40,47
+37,"Deaconess Memorial Medical Center",767,2184,2861,-677,-0.88,48
+109,"Union Hospital",2790,10978,11771,-793,-0.28,49
+103,"Memorial Hospital of South Bend",4300,19681,20590,-909,-0.21,50
+31,"Lutheran Hospital of Indiana",2956,12401,13445,-1044,-0.35,51
+23,"Elkhart General Hospital",2053,7598,8735,-1137,-0.55,52
+22,"St. Catherine Hospital, Inc.",1314,6017,7292,-1275,-0.97,53
+16,"Columbus Regional Hospital",1383,5160,6440,-1280,-0.93,54
+94,"Reid Health",2190,7388,9232,-1844,-0.84,55
+476,"Parkview Behavioral Health",1866,9172,12107,-2935,-1.57,56
