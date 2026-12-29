@@ -131,7 +131,7 @@ All Indiana hospitals, same illness and severity, only where both groups have 30
 - Weighted by number of stays, the gap is 0.37 days per stay, or 64,485 extra days statewide.
 - The overall gap before matching was 0.31 days (finding 01), so the mix of illnesses and severity doesn't explain it.
 
-**Not yet tested:** whether the gap is bigger than chance (see the statistics notebook).
+**Tested:** the gap is bigger than chance (see finding 10).
 
 **Limitation:** this doesn't show why. The data has no age, discharge destination or approval delays.
 
@@ -172,3 +172,21 @@ Some state averages are based on fewer than 30 stays, so one hospital could be c
 - The same five hospitals stay on top. Michiana (8,125 extra days) and IU Health University (7,916) swap 4th and 5th place.
 - The biggest change among the top five is IU Health University, from 8,458 to 7,916 extra days.
 - So the ranking doesn't depend on small, unreliable averages.
+
+---
+
+## 10. The Medicare Advantage gap is bigger than chance, at every severity level
+
+*Notebook: `notebooks/05_statistics.ipynb`*
+
+Wilcoxon signed-rank test on 603 matched pairs. Each pair compares the average stay of Medicare Advantage and Traditional Medicare patients with the same illness and severity.
+
+- The gap is very unlikely to be chance (p < 0.001).
+- The median gap is 0.38 days. Weighted by number of stays, it is 0.37 days (finding 06), so both ways of measuring agree.
+
+![Bar chart of the Medicare Advantage gap by severity level](../images/ma_gap_by_severity.png)
+
+- Medicare Advantage stays were longer in 72% to 84% of the pairs at every level, and all four levels have p < 0.001.
+- The gap is largest in days for the sickest patients. They also stay longer in general, so there is more room for a gap.
+
+**Limitation:** the test shows a real difference, not its cause. The data has no age, discharge destination or approval delays.
