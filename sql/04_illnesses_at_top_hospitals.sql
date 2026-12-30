@@ -30,9 +30,8 @@ hs.APRDRG,
 h.Hospital_Name,
 hs.TOTAL_STAYS,
 hs.ACTUAL_DAYS,
-ROUND(hs.EXPECTED_DAYS,0) AS EXPECTED_DAYS,
-ROUND(hs.EXTRA_DAYS) AS EXTRA_DAYS,-- Total extra days shows the size of the problem.
-ROUND(hs.EXTRA_DAYS/hs.TOTAL_STAYS,0) AS EXTRA_PER_STAY, -- Extra days per stay: how far over normal a typical stay runs, 
+hs.EXPECTED_DAYS,
+hs.EXTRA_DAYS,-- Total extra days shows the size of the problem.
 RANK() OVER(PARTITION BY hs.HOSPITAL_ID ORDER BY hs.EXTRA_DAYS DESC) AS RN 
 FROM hospital_stays hs LEFT JOIN hospitals h 
 ON hs.HOSPITAL_ID=h.Hospital_ID 

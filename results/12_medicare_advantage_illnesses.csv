@@ -1,0 +1,7 @@
+HOSPITAL_ID,Hospital_Name,APRDRG,ILLNESS,TOTAL_STAYS,EXTRA_DAYS,EXTRA_PER_STAY,RN
+49,"Methodist Hospitals, Southlake Campus",720,"Septicemia and disseminated infections",151,849,5.62,1
+49,"Methodist Hospitals, Southlake Campus",194,"Heart failure",229,450,1.96,2
+49,"Methodist Hospitals, Southlake Campus",469,"Acute kidney injury",101,326,3.23,3
+53,"Indiana University Health Methodist Hospital",720,"Septicemia and disseminated infections",428,973,2.27,1
+53,"Indiana University Health Methodist Hospital",192,"Cardiac catheterization for other non-coronary conditions",115,593,5.16,2
+53,"Indiana University Health Methodist Hospital",710,"Infections and parasitic diseases including HIV with O.R. procedure",110,277,2.52,3

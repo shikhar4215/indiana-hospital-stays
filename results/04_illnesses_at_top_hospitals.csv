@@ -1,7 +1,7 @@
 HOSPITAL_ID,Hospital_Name,APRDRG,ILLNESS,TOTAL_STAYS,EXTRA_DAYS,EXTRA_PER_STAY,RN
 1,"Indiana University Health University Hospital",720,"Septicemia and disseminated infections",356,861,2.42,1
 1,"Indiana University Health University Hospital",282,"Disorders of pancreas except malignancy",247,428,1.73,2
-1,"Indiana University Health University Hospital",220,"Major stomach, esophageal and duodenal procedures",173,357,2.06,3
+1,"Indiana University Health University Hospital",220,"Major stomach, esophageal and duodenal procedures",173,357,2.07,3
 456,"Michiana Behavioral Health",751,"Depressive disorders",622,4414,7.10,1
 456,"Michiana Behavioral Health",758,"Disorders of impulse control & development",523,3512,6.72,2
 456,"Michiana Behavioral Health",753,"Bipolar disorders",34,90,2.65,3
