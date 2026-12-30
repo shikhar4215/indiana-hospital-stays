@@ -8,6 +8,8 @@ Every number here comes from a query or notebook saved in this repo.
 
 **Main: start with Southlake's Medicare Advantage patients, and review septicemia, heart failure and acute kidney injury stays first.** These patients stay about 2.4 days longer than the state average for the same illness and severity, across 2,824 stays (finding 05). For septicemia the gap is 5.62 days per stay (finding 12). The data doesn't show why, so the insurer should review cases with the hospital before changing anything.
 
+**How sure is that?** Southlake ran longest per stay of all ranked general hospitals in every year from 2021 to 2025 (finding 13), and it comes first in 246 of 270 versions of this analysis (finding 17). One condition: the insurer has to sell Medicare Advantage. Without it, the first call is IU Health University Hospital (finding 15).
+
 **Add-on, for insurers with Medicaid plans: ask Michiana Behavioral Health about its long Medicaid stays.** It has the most extra Medicaid days in the state: 6,256 across 865 stays (finding 11). Most of them come from 187 Medicaid Managed Care stays, which average about 41 days (finding 05). It may run a long-stay program, which this data can't show, so find that out before treating it as a problem.
 
 **Why not the largest total?** Ascension St. Vincent has the most extra days (12,282), but it is also the largest of the five hospitals and runs only 0.53 days over per stay (finding 02). It is the next place to look.
@@ -18,6 +20,7 @@ Every number here comes from a query or notebook saved in this repo.
 - **Southlake has the most per stay** of the four, at 1.56 extra days.
 - **Medicare Advantage is the largest part.** It makes up about 60% of the extra days at these four hospitals, from 39% of the stays.
 - **Across the state, Medicare Advantage patients stay about 0.37 days longer** than similar Traditional Medicare patients. This is very unlikely to be chance (p < 0.001).
+- **2025 wasn't a one-off.** Southlake ran longest every year since 2021. Northlake, its sister campus, went from 1.42 extra days per stay to 0.57 in the same years.
 - **Michiana is reported separately** because it is a mental health hospital. It used twice the expected days.
 - **Main limitation:** the data shows where stays run longer than expected, not why or what they cost the insurer.
 
@@ -30,6 +33,7 @@ Every number here comes from a query or notebook saved in this repo.
 | Extra days | Actual days minus expected days |
 | Extra per stay | Extra days divided by number of stays |
 | Ratio | Actual days divided by expected days. 1.00 is the state average |
+| General hospital | Any hospital that isn't a mental health, rehab, long-term care or children's hospital |
 
 ---
 
@@ -242,3 +246,105 @@ Medicare Advantage stays only, compared with the state average for the same Medi
 - Southlake's top three add up to 1,625 of its 6,865 Medicare Advantage extra days (about 24%). The rest is spread over many illnesses.
 
 **Limitation:** this shows which illnesses to review first, not why those stays run long.
+
+---
+
+## 13. Southlake ran longest every year, while its sister campus cut its extra days by more than half
+
+*Query: `sql/13_extra_days_by_year.sql`. The four older years are added in `notebooks/06_add_2021_2024.ipynb`*
+
+![Line chart of extra days per stay from 2021 to 2025, Southlake and Northlake against all other general hospitals](../images/southlake_by_year.png)
+
+Same method as finding 02, worked out separately for each year. Between 86 and 90 general hospitals are ranked each year.
+
+| Year | Southlake, extra per stay | Rank | Northlake, extra per stay | Rank |
+| ---: | ---: | ---: | ---: | ---: |
+| 2021 | 1.93 | 1 | 1.42 | 2 |
+| 2022 | 2.00 | 1 | 1.70 | 2 |
+| 2023 | 1.94 | 1 | 1.43 | 2 |
+| 2024 | 1.80 | 1 | 0.77 | 3 |
+| 2025 | 1.56 | 1 | 0.57 | 4 |
+
+- So 2025 wasn't one odd year.
+- If Southlake ran at Northlake's 2025 level, that would be 5,418 fewer days a year. That is about 15 beds, counting one bed kept full all year as 365 days.
+
+**Check:** the 2025 row matches finding 02 (8,584 extra days, 1.56 per stay). The five years add up to 3,646,847 stays. One 2021 row has no days and is left out.
+
+**Trap:** some hospital groups changed how they label payers. At IU Health, Medicare Advantage jumps from 8.7% to 22.5% of stays in 2025, while its two commercial labels drop from 59.3% to 31.2%. So trends use all private plans together, never one plan alone.
+
+**Limitation:** this doesn't show what Northlake did, or whether the same would work at Southlake. That is the first question for the hospital.
+
+---
+
+## 14. Medicare Advantage patients stay longer inside the same hospital, too
+
+*Query: `sql/14_medicare_gap_by_hospital.sql`*
+
+Finding 06 could have meant that Medicare Advantage patients simply go to slower hospitals. So here they are only compared with Traditional Medicare patients in the same hospital, with the same illness and severity. Hospitals need 500 or more matched Medicare Advantage stays and 300 or more Traditional Medicare stays.
+
+- In 2025, Medicare Advantage stays were longer at 64 of 65 hospitals. The average gap was 0.47 days per stay.
+- It isn't new. It was 46 of 49 hospitals in 2021, 47 of 48 in 2022, 56 of 59 in 2023 and 57 of 60 in 2024.
+- Southlake has the widest gap of all in 2025: 1.45 days per stay.
+- Southlake's Traditional Medicare patients also run long, by 1.13 days over the state's Traditional Medicare average. So part of the problem goes with the hospital, and part goes with the plan.
+
+**Limitation:** this doesn't show why. Waiting for an insurer's approval is one possible reason, but the data doesn't record reasons.
+
+---
+
+## 15. The first call depends on the plans the insurer sells
+
+*Query: `sql/15_first_call_by_plan.sql`*
+
+The rule is the same every time: take the five general hospitals with the most extra days, then call the one that runs longest per stay.
+
+| The insurer sells | Call first | Extra per stay | Extra days | Runner-up |
+| --- | --- | ---: | ---: | --- |
+| All three kinds | Southlake | 1.56 | 8,584 | IU Health University, 1.19 |
+| Medicare Advantage only | Southlake | 2.43 | 6,865 | IU Health University, 1.44 |
+| Medicare Advantage and Medicaid | Southlake | 1.73 | 7,512 | IU Health University, 1.52 |
+| Medicare Advantage and commercial | Southlake | 1.97 | 7,875 | IU Health University, 1.11 |
+| Commercial only | IU Health University | 0.89 | 3,202 | Southlake, 0.75 |
+| Medicaid and commercial | IU Health University | 1.04 | 4,853 | Southlake, 0.62 |
+| Medicaid only | IU Health University | 1.57 | 1,681 | IU Health Methodist, 0.88 |
+
+- Every mix with Medicare Advantage in it leads to Southlake. So the recommendation needs that condition.
+- Michiana isn't in this table, because mental health hospitals are reported separately (finding 11).
+
+**Check:** the first row matches finding 02.
+
+---
+
+## 16. New base table for the dashboard, with all five years
+
+*Query: `sql/16_powerbi_base_table.sql`*
+
+No finding here. It takes over from the table in finding 08, and adds the years, the severity levels and the payers that aren't private insurers.
+
+- It has 779,825 rows, one for each year, hospital, payer, illness and severity.
+- "Expected" depends on which plans an insurer sells, so there is one expected column for each mix of plans.
+- The file is too big for the repo. Notebook 06 builds it again in one run.
+
+**Check:** 3,646,847 stays and 18,439,349 days, the same as the state's five files. For every expected column, expected and actual days across the state are within 4 days of each other.
+
+---
+
+## 17. The answer holds up, as long as the insurer sells Medicare Advantage
+
+*Notebook: `notebooks/07_does_it_hold_up.ipynb`*
+
+![Grid of 270 squares, one for each version of the analysis, colored by the hospital that comes first](../images/does_it_hold_up.png)
+
+This one tries to prove the recommendation wrong.
+
+| Could it be... | Test | Result |
+| --- | --- | --- |
+| One odd year? | The same ranking for 2021 to 2025 | Southlake is first in all five |
+| My own rules? | 270 versions, with other cutoffs, shortlists, averages and years | Southlake is first in 246 |
+| The area? | The 8 other general hospitals within 25 miles | They average 0.00 extra days per stay |
+| A few freak stays? | Leave out groups averaging over 30 days | 1.47 extra days per stay instead of 1.56 |
+| Only the sickest patients? | Each severity level on its own | Over at all four: 0.52, 1.18, 2.39 and 5.09 |
+
+- All 24 versions that name another hospital use a shortlist of only three, which favors very large hospitals. With a shortlist of five or ten, Southlake is first in 180 of 180.
+- **The weak spot is an insurer that only sells Medicaid.** IU Health University comes first in 46 of the 54 versions for 2025, but other hospitals did in earlier years. Treat that one as a first guess.
+
+**Limitation:** none of this shows why stays run long. The data can't rule out reasons it doesn't record, such as patients who live alone or a wait for a nursing home bed.
