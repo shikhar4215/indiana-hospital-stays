@@ -1,0 +1,8 @@
+PLANS_SOLD,CALL_FIRST,TOTAL_STAYS,ACTUAL_STAY,EXPECTED_STAY,EXTRA_PER_STAY,EXTRA_DAYS,RUNNER_UP,RUNNER_UP_PER_STAY
+All three,Methodist Southlake,5510,6.26,4.71,1.56,8584,IU Health University,1.19
+Medicare Advantage only,Methodist Southlake,2824,7.84,5.41,2.43,6865,IU Health University,1.44
+Medicaid only,IU Health University,1073,9.19,7.62,1.57,1681,IU Health Methodist,0.88
+Commercial only,IU Health University,3579,7.99,7.09,0.89,3202,Methodist Southlake,0.75
+Medicare Advantage + Medicaid,Methodist Southlake,4331,6.66,4.93,1.73,7512,IU Health University,1.52
+Medicare Advantage + Commercial,Methodist Southlake,4003,6.95,4.98,1.97,7875,IU Health University,1.11
+Medicaid + Commercial,IU Health University,4652,8.26,7.22,1.04,4853,Methodist Southlake,0.62

@@ -1,0 +1,1891 @@
+PLANS_SOLD,YEAR,LONG_STAYS,NORMAL,MIN_STAYS,SHORTLIST,HOSPITAL_ID,CALL_FIRST
+All three,2021,kept,state,300,3,49,Methodist Southlake
+All three,2021,kept,state,300,5,49,Methodist Southlake
+All three,2021,kept,state,300,10,49,Methodist Southlake
+All three,2021,kept,state,500,3,49,Methodist Southlake
+All three,2021,kept,state,500,5,49,Methodist Southlake
+All three,2021,kept,state,500,10,49,Methodist Southlake
+All three,2021,kept,state,1000,3,49,Methodist Southlake
+All three,2021,kept,state,1000,5,49,Methodist Southlake
+All three,2021,kept,state,1000,10,49,Methodist Southlake
+All three,2021,kept,others,300,3,49,Methodist Southlake
+All three,2021,kept,others,300,5,49,Methodist Southlake
+All three,2021,kept,others,300,10,49,Methodist Southlake
+All three,2021,kept,others,500,3,49,Methodist Southlake
+All three,2021,kept,others,500,5,49,Methodist Southlake
+All three,2021,kept,others,500,10,49,Methodist Southlake
+All three,2021,kept,others,1000,3,49,Methodist Southlake
+All three,2021,kept,others,1000,5,49,Methodist Southlake
+All three,2021,kept,others,1000,10,49,Methodist Southlake
+All three,2021,kept,solid,300,3,49,Methodist Southlake
+All three,2021,kept,solid,300,5,49,Methodist Southlake
+All three,2021,kept,solid,300,10,49,Methodist Southlake
+All three,2021,kept,solid,500,3,49,Methodist Southlake
+All three,2021,kept,solid,500,5,49,Methodist Southlake
+All three,2021,kept,solid,500,10,49,Methodist Southlake
+All three,2021,kept,solid,1000,3,49,Methodist Southlake
+All three,2021,kept,solid,1000,5,49,Methodist Southlake
+All three,2021,kept,solid,1000,10,49,Methodist Southlake
+All three,2021,left out,state,300,3,49,Methodist Southlake
+All three,2021,left out,state,300,5,49,Methodist Southlake
+All three,2021,left out,state,300,10,49,Methodist Southlake
+All three,2021,left out,state,500,3,49,Methodist Southlake
+All three,2021,left out,state,500,5,49,Methodist Southlake
+All three,2021,left out,state,500,10,49,Methodist Southlake
+All three,2021,left out,state,1000,3,49,Methodist Southlake
+All three,2021,left out,state,1000,5,49,Methodist Southlake
+All three,2021,left out,state,1000,10,49,Methodist Southlake
+All three,2021,left out,others,300,3,49,Methodist Southlake
+All three,2021,left out,others,300,5,49,Methodist Southlake
+All three,2021,left out,others,300,10,49,Methodist Southlake
+All three,2021,left out,others,500,3,49,Methodist Southlake
+All three,2021,left out,others,500,5,49,Methodist Southlake
+All three,2021,left out,others,500,10,49,Methodist Southlake
+All three,2021,left out,others,1000,3,49,Methodist Southlake
+All three,2021,left out,others,1000,5,49,Methodist Southlake
+All three,2021,left out,others,1000,10,49,Methodist Southlake
+All three,2021,left out,solid,300,3,49,Methodist Southlake
+All three,2021,left out,solid,300,5,49,Methodist Southlake
+All three,2021,left out,solid,300,10,49,Methodist Southlake
+All three,2021,left out,solid,500,3,49,Methodist Southlake
+All three,2021,left out,solid,500,5,49,Methodist Southlake
+All three,2021,left out,solid,500,10,49,Methodist Southlake
+All three,2021,left out,solid,1000,3,49,Methodist Southlake
+All three,2021,left out,solid,1000,5,49,Methodist Southlake
+All three,2021,left out,solid,1000,10,49,Methodist Southlake
+All three,2022,kept,state,300,3,49,Methodist Southlake
+All three,2022,kept,state,300,5,49,Methodist Southlake
+All three,2022,kept,state,300,10,49,Methodist Southlake
+All three,2022,kept,state,500,3,49,Methodist Southlake
+All three,2022,kept,state,500,5,49,Methodist Southlake
+All three,2022,kept,state,500,10,49,Methodist Southlake
+All three,2022,kept,state,1000,3,49,Methodist Southlake
+All three,2022,kept,state,1000,5,49,Methodist Southlake
+All three,2022,kept,state,1000,10,49,Methodist Southlake
+All three,2022,kept,others,300,3,49,Methodist Southlake
+All three,2022,kept,others,300,5,49,Methodist Southlake
+All three,2022,kept,others,300,10,49,Methodist Southlake
+All three,2022,kept,others,500,3,49,Methodist Southlake
+All three,2022,kept,others,500,5,49,Methodist Southlake
+All three,2022,kept,others,500,10,49,Methodist Southlake
+All three,2022,kept,others,1000,3,49,Methodist Southlake
+All three,2022,kept,others,1000,5,49,Methodist Southlake
+All three,2022,kept,others,1000,10,49,Methodist Southlake
+All three,2022,kept,solid,300,3,49,Methodist Southlake
+All three,2022,kept,solid,300,5,49,Methodist Southlake
+All three,2022,kept,solid,300,10,49,Methodist Southlake
+All three,2022,kept,solid,500,3,49,Methodist Southlake
+All three,2022,kept,solid,500,5,49,Methodist Southlake
+All three,2022,kept,solid,500,10,49,Methodist Southlake
+All three,2022,kept,solid,1000,3,49,Methodist Southlake
+All three,2022,kept,solid,1000,5,49,Methodist Southlake
+All three,2022,kept,solid,1000,10,49,Methodist Southlake
+All three,2022,left out,state,300,3,49,Methodist Southlake
+All three,2022,left out,state,300,5,49,Methodist Southlake
+All three,2022,left out,state,300,10,49,Methodist Southlake
+All three,2022,left out,state,500,3,49,Methodist Southlake
+All three,2022,left out,state,500,5,49,Methodist Southlake
+All three,2022,left out,state,500,10,49,Methodist Southlake
+All three,2022,left out,state,1000,3,49,Methodist Southlake
+All three,2022,left out,state,1000,5,49,Methodist Southlake
+All three,2022,left out,state,1000,10,49,Methodist Southlake
+All three,2022,left out,others,300,3,49,Methodist Southlake
+All three,2022,left out,others,300,5,49,Methodist Southlake
+All three,2022,left out,others,300,10,49,Methodist Southlake
+All three,2022,left out,others,500,3,49,Methodist Southlake
+All three,2022,left out,others,500,5,49,Methodist Southlake
+All three,2022,left out,others,500,10,49,Methodist Southlake
+All three,2022,left out,others,1000,3,49,Methodist Southlake
+All three,2022,left out,others,1000,5,49,Methodist Southlake
+All three,2022,left out,others,1000,10,49,Methodist Southlake
+All three,2022,left out,solid,300,3,49,Methodist Southlake
+All three,2022,left out,solid,300,5,49,Methodist Southlake
+All three,2022,left out,solid,300,10,49,Methodist Southlake
+All three,2022,left out,solid,500,3,49,Methodist Southlake
+All three,2022,left out,solid,500,5,49,Methodist Southlake
+All three,2022,left out,solid,500,10,49,Methodist Southlake
+All three,2022,left out,solid,1000,3,49,Methodist Southlake
+All three,2022,left out,solid,1000,5,49,Methodist Southlake
+All three,2022,left out,solid,1000,10,49,Methodist Southlake
+All three,2023,kept,state,300,3,49,Methodist Southlake
+All three,2023,kept,state,300,5,49,Methodist Southlake
+All three,2023,kept,state,300,10,49,Methodist Southlake
+All three,2023,kept,state,500,3,49,Methodist Southlake
+All three,2023,kept,state,500,5,49,Methodist Southlake
+All three,2023,kept,state,500,10,49,Methodist Southlake
+All three,2023,kept,state,1000,3,49,Methodist Southlake
+All three,2023,kept,state,1000,5,49,Methodist Southlake
+All three,2023,kept,state,1000,10,49,Methodist Southlake
+All three,2023,kept,others,300,3,49,Methodist Southlake
+All three,2023,kept,others,300,5,49,Methodist Southlake
+All three,2023,kept,others,300,10,49,Methodist Southlake
+All three,2023,kept,others,500,3,49,Methodist Southlake
+All three,2023,kept,others,500,5,49,Methodist Southlake
+All three,2023,kept,others,500,10,49,Methodist Southlake
+All three,2023,kept,others,1000,3,49,Methodist Southlake
+All three,2023,kept,others,1000,5,49,Methodist Southlake
+All three,2023,kept,others,1000,10,49,Methodist Southlake
+All three,2023,kept,solid,300,3,49,Methodist Southlake
+All three,2023,kept,solid,300,5,49,Methodist Southlake
+All three,2023,kept,solid,300,10,49,Methodist Southlake
+All three,2023,kept,solid,500,3,49,Methodist Southlake
+All three,2023,kept,solid,500,5,49,Methodist Southlake
+All three,2023,kept,solid,500,10,49,Methodist Southlake
+All three,2023,kept,solid,1000,3,49,Methodist Southlake
+All three,2023,kept,solid,1000,5,49,Methodist Southlake
+All three,2023,kept,solid,1000,10,49,Methodist Southlake
+All three,2023,left out,state,300,3,49,Methodist Southlake
+All three,2023,left out,state,300,5,49,Methodist Southlake
+All three,2023,left out,state,300,10,49,Methodist Southlake
+All three,2023,left out,state,500,3,49,Methodist Southlake
+All three,2023,left out,state,500,5,49,Methodist Southlake
+All three,2023,left out,state,500,10,49,Methodist Southlake
+All three,2023,left out,state,1000,3,49,Methodist Southlake
+All three,2023,left out,state,1000,5,49,Methodist Southlake
+All three,2023,left out,state,1000,10,49,Methodist Southlake
+All three,2023,left out,others,300,3,49,Methodist Southlake
+All three,2023,left out,others,300,5,49,Methodist Southlake
+All three,2023,left out,others,300,10,49,Methodist Southlake
+All three,2023,left out,others,500,3,49,Methodist Southlake
+All three,2023,left out,others,500,5,49,Methodist Southlake
+All three,2023,left out,others,500,10,49,Methodist Southlake
+All three,2023,left out,others,1000,3,49,Methodist Southlake
+All three,2023,left out,others,1000,5,49,Methodist Southlake
+All three,2023,left out,others,1000,10,49,Methodist Southlake
+All three,2023,left out,solid,300,3,49,Methodist Southlake
+All three,2023,left out,solid,300,5,49,Methodist Southlake
+All three,2023,left out,solid,300,10,49,Methodist Southlake
+All three,2023,left out,solid,500,3,49,Methodist Southlake
+All three,2023,left out,solid,500,5,49,Methodist Southlake
+All three,2023,left out,solid,500,10,49,Methodist Southlake
+All three,2023,left out,solid,1000,3,49,Methodist Southlake
+All three,2023,left out,solid,1000,5,49,Methodist Southlake
+All three,2023,left out,solid,1000,10,49,Methodist Southlake
+All three,2024,kept,state,300,3,53,IU Health Methodist
+All three,2024,kept,state,300,5,49,Methodist Southlake
+All three,2024,kept,state,300,10,49,Methodist Southlake
+All three,2024,kept,state,500,3,53,IU Health Methodist
+All three,2024,kept,state,500,5,49,Methodist Southlake
+All three,2024,kept,state,500,10,49,Methodist Southlake
+All three,2024,kept,state,1000,3,53,IU Health Methodist
+All three,2024,kept,state,1000,5,49,Methodist Southlake
+All three,2024,kept,state,1000,10,49,Methodist Southlake
+All three,2024,kept,others,300,3,53,IU Health Methodist
+All three,2024,kept,others,300,5,49,Methodist Southlake
+All three,2024,kept,others,300,10,49,Methodist Southlake
+All three,2024,kept,others,500,3,53,IU Health Methodist
+All three,2024,kept,others,500,5,49,Methodist Southlake
+All three,2024,kept,others,500,10,49,Methodist Southlake
+All three,2024,kept,others,1000,3,53,IU Health Methodist
+All three,2024,kept,others,1000,5,49,Methodist Southlake
+All three,2024,kept,others,1000,10,49,Methodist Southlake
+All three,2024,kept,solid,300,3,53,IU Health Methodist
+All three,2024,kept,solid,300,5,49,Methodist Southlake
+All three,2024,kept,solid,300,10,49,Methodist Southlake
+All three,2024,kept,solid,500,3,53,IU Health Methodist
+All three,2024,kept,solid,500,5,49,Methodist Southlake
+All three,2024,kept,solid,500,10,49,Methodist Southlake
+All three,2024,kept,solid,1000,3,53,IU Health Methodist
+All three,2024,kept,solid,1000,5,49,Methodist Southlake
+All three,2024,kept,solid,1000,10,49,Methodist Southlake
+All three,2024,left out,state,300,3,53,IU Health Methodist
+All three,2024,left out,state,300,5,49,Methodist Southlake
+All three,2024,left out,state,300,10,49,Methodist Southlake
+All three,2024,left out,state,500,3,53,IU Health Methodist
+All three,2024,left out,state,500,5,49,Methodist Southlake
+All three,2024,left out,state,500,10,49,Methodist Southlake
+All three,2024,left out,state,1000,3,53,IU Health Methodist
+All three,2024,left out,state,1000,5,49,Methodist Southlake
+All three,2024,left out,state,1000,10,49,Methodist Southlake
+All three,2024,left out,others,300,3,53,IU Health Methodist
+All three,2024,left out,others,300,5,49,Methodist Southlake
+All three,2024,left out,others,300,10,49,Methodist Southlake
+All three,2024,left out,others,500,3,53,IU Health Methodist
+All three,2024,left out,others,500,5,49,Methodist Southlake
+All three,2024,left out,others,500,10,49,Methodist Southlake
+All three,2024,left out,others,1000,3,53,IU Health Methodist
+All three,2024,left out,others,1000,5,49,Methodist Southlake
+All three,2024,left out,others,1000,10,49,Methodist Southlake
+All three,2024,left out,solid,300,3,53,IU Health Methodist
+All three,2024,left out,solid,300,5,49,Methodist Southlake
+All three,2024,left out,solid,300,10,49,Methodist Southlake
+All three,2024,left out,solid,500,3,53,IU Health Methodist
+All three,2024,left out,solid,500,5,49,Methodist Southlake
+All three,2024,left out,solid,500,10,49,Methodist Southlake
+All three,2024,left out,solid,1000,3,53,IU Health Methodist
+All three,2024,left out,solid,1000,5,49,Methodist Southlake
+All three,2024,left out,solid,1000,10,49,Methodist Southlake
+All three,2025,kept,state,300,3,49,Methodist Southlake
+All three,2025,kept,state,300,5,49,Methodist Southlake
+All three,2025,kept,state,300,10,49,Methodist Southlake
+All three,2025,kept,state,500,3,49,Methodist Southlake
+All three,2025,kept,state,500,5,49,Methodist Southlake
+All three,2025,kept,state,500,10,49,Methodist Southlake
+All three,2025,kept,state,1000,3,49,Methodist Southlake
+All three,2025,kept,state,1000,5,49,Methodist Southlake
+All three,2025,kept,state,1000,10,49,Methodist Southlake
+All three,2025,kept,others,300,3,1,IU Health University
+All three,2025,kept,others,300,5,49,Methodist Southlake
+All three,2025,kept,others,300,10,49,Methodist Southlake
+All three,2025,kept,others,500,3,1,IU Health University
+All three,2025,kept,others,500,5,49,Methodist Southlake
+All three,2025,kept,others,500,10,49,Methodist Southlake
+All three,2025,kept,others,1000,3,1,IU Health University
+All three,2025,kept,others,1000,5,49,Methodist Southlake
+All three,2025,kept,others,1000,10,49,Methodist Southlake
+All three,2025,kept,solid,300,3,49,Methodist Southlake
+All three,2025,kept,solid,300,5,49,Methodist Southlake
+All three,2025,kept,solid,300,10,49,Methodist Southlake
+All three,2025,kept,solid,500,3,49,Methodist Southlake
+All three,2025,kept,solid,500,5,49,Methodist Southlake
+All three,2025,kept,solid,500,10,49,Methodist Southlake
+All three,2025,kept,solid,1000,3,49,Methodist Southlake
+All three,2025,kept,solid,1000,5,49,Methodist Southlake
+All three,2025,kept,solid,1000,10,49,Methodist Southlake
+All three,2025,left out,state,300,3,49,Methodist Southlake
+All three,2025,left out,state,300,5,49,Methodist Southlake
+All three,2025,left out,state,300,10,49,Methodist Southlake
+All three,2025,left out,state,500,3,49,Methodist Southlake
+All three,2025,left out,state,500,5,49,Methodist Southlake
+All three,2025,left out,state,500,10,49,Methodist Southlake
+All three,2025,left out,state,1000,3,49,Methodist Southlake
+All three,2025,left out,state,1000,5,49,Methodist Southlake
+All three,2025,left out,state,1000,10,49,Methodist Southlake
+All three,2025,left out,others,300,3,1,IU Health University
+All three,2025,left out,others,300,5,49,Methodist Southlake
+All three,2025,left out,others,300,10,49,Methodist Southlake
+All three,2025,left out,others,500,3,1,IU Health University
+All three,2025,left out,others,500,5,49,Methodist Southlake
+All three,2025,left out,others,500,10,49,Methodist Southlake
+All three,2025,left out,others,1000,3,1,IU Health University
+All three,2025,left out,others,1000,5,49,Methodist Southlake
+All three,2025,left out,others,1000,10,49,Methodist Southlake
+All three,2025,left out,solid,300,3,49,Methodist Southlake
+All three,2025,left out,solid,300,5,49,Methodist Southlake
+All three,2025,left out,solid,300,10,49,Methodist Southlake
+All three,2025,left out,solid,500,3,49,Methodist Southlake
+All three,2025,left out,solid,500,5,49,Methodist Southlake
+All three,2025,left out,solid,500,10,49,Methodist Southlake
+All three,2025,left out,solid,1000,3,49,Methodist Southlake
+All three,2025,left out,solid,1000,5,49,Methodist Southlake
+All three,2025,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2021,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2021,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2022,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2022,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2023,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2023,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2024,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2024,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2025,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage only,2025,left out,solid,1000,10,49,Methodist Southlake
+Medicaid only,2021,kept,state,300,3,38,Methodist Northlake
+Medicaid only,2021,kept,state,300,5,49,Methodist Southlake
+Medicaid only,2021,kept,state,300,10,49,Methodist Southlake
+Medicaid only,2021,kept,state,500,3,38,Methodist Northlake
+Medicaid only,2021,kept,state,500,5,49,Methodist Southlake
+Medicaid only,2021,kept,state,500,10,49,Methodist Southlake
+Medicaid only,2021,kept,state,1000,3,38,Methodist Northlake
+Medicaid only,2021,kept,state,1000,5,49,Methodist Southlake
+Medicaid only,2021,kept,state,1000,10,49,Methodist Southlake
+Medicaid only,2021,kept,others,300,3,49,Methodist Southlake
+Medicaid only,2021,kept,others,300,5,49,Methodist Southlake
+Medicaid only,2021,kept,others,300,10,49,Methodist Southlake
+Medicaid only,2021,kept,others,500,3,49,Methodist Southlake
+Medicaid only,2021,kept,others,500,5,49,Methodist Southlake
+Medicaid only,2021,kept,others,500,10,49,Methodist Southlake
+Medicaid only,2021,kept,others,1000,3,49,Methodist Southlake
+Medicaid only,2021,kept,others,1000,5,49,Methodist Southlake
+Medicaid only,2021,kept,others,1000,10,49,Methodist Southlake
+Medicaid only,2021,kept,solid,300,3,139,Community North
+Medicaid only,2021,kept,solid,300,5,38,Methodist Northlake
+Medicaid only,2021,kept,solid,300,10,38,Methodist Northlake
+Medicaid only,2021,kept,solid,500,3,139,Community North
+Medicaid only,2021,kept,solid,500,5,38,Methodist Northlake
+Medicaid only,2021,kept,solid,500,10,38,Methodist Northlake
+Medicaid only,2021,kept,solid,1000,3,139,Community North
+Medicaid only,2021,kept,solid,1000,5,38,Methodist Northlake
+Medicaid only,2021,kept,solid,1000,10,38,Methodist Northlake
+Medicaid only,2021,left out,state,300,3,38,Methodist Northlake
+Medicaid only,2021,left out,state,300,5,38,Methodist Northlake
+Medicaid only,2021,left out,state,300,10,38,Methodist Northlake
+Medicaid only,2021,left out,state,500,3,38,Methodist Northlake
+Medicaid only,2021,left out,state,500,5,38,Methodist Northlake
+Medicaid only,2021,left out,state,500,10,38,Methodist Northlake
+Medicaid only,2021,left out,state,1000,3,38,Methodist Northlake
+Medicaid only,2021,left out,state,1000,5,38,Methodist Northlake
+Medicaid only,2021,left out,state,1000,10,38,Methodist Northlake
+Medicaid only,2021,left out,others,300,3,38,Methodist Northlake
+Medicaid only,2021,left out,others,300,5,49,Methodist Southlake
+Medicaid only,2021,left out,others,300,10,49,Methodist Southlake
+Medicaid only,2021,left out,others,500,3,38,Methodist Northlake
+Medicaid only,2021,left out,others,500,5,49,Methodist Southlake
+Medicaid only,2021,left out,others,500,10,49,Methodist Southlake
+Medicaid only,2021,left out,others,1000,3,38,Methodist Northlake
+Medicaid only,2021,left out,others,1000,5,49,Methodist Southlake
+Medicaid only,2021,left out,others,1000,10,49,Methodist Southlake
+Medicaid only,2021,left out,solid,300,3,139,Community North
+Medicaid only,2021,left out,solid,300,5,38,Methodist Northlake
+Medicaid only,2021,left out,solid,300,10,38,Methodist Northlake
+Medicaid only,2021,left out,solid,500,3,139,Community North
+Medicaid only,2021,left out,solid,500,5,38,Methodist Northlake
+Medicaid only,2021,left out,solid,500,10,38,Methodist Northlake
+Medicaid only,2021,left out,solid,1000,3,139,Community North
+Medicaid only,2021,left out,solid,1000,5,38,Methodist Northlake
+Medicaid only,2021,left out,solid,1000,10,38,Methodist Northlake
+Medicaid only,2022,kept,state,300,3,38,Methodist Northlake
+Medicaid only,2022,kept,state,300,5,38,Methodist Northlake
+Medicaid only,2022,kept,state,300,10,38,Methodist Northlake
+Medicaid only,2022,kept,state,500,3,38,Methodist Northlake
+Medicaid only,2022,kept,state,500,5,38,Methodist Northlake
+Medicaid only,2022,kept,state,500,10,38,Methodist Northlake
+Medicaid only,2022,kept,state,1000,3,38,Methodist Northlake
+Medicaid only,2022,kept,state,1000,5,38,Methodist Northlake
+Medicaid only,2022,kept,state,1000,10,38,Methodist Northlake
+Medicaid only,2022,kept,others,300,3,38,Methodist Northlake
+Medicaid only,2022,kept,others,300,5,38,Methodist Northlake
+Medicaid only,2022,kept,others,300,10,38,Methodist Northlake
+Medicaid only,2022,kept,others,500,3,38,Methodist Northlake
+Medicaid only,2022,kept,others,500,5,38,Methodist Northlake
+Medicaid only,2022,kept,others,500,10,38,Methodist Northlake
+Medicaid only,2022,kept,others,1000,3,38,Methodist Northlake
+Medicaid only,2022,kept,others,1000,5,38,Methodist Northlake
+Medicaid only,2022,kept,others,1000,10,38,Methodist Northlake
+Medicaid only,2022,kept,solid,300,3,38,Methodist Northlake
+Medicaid only,2022,kept,solid,300,5,38,Methodist Northlake
+Medicaid only,2022,kept,solid,300,10,38,Methodist Northlake
+Medicaid only,2022,kept,solid,500,3,38,Methodist Northlake
+Medicaid only,2022,kept,solid,500,5,38,Methodist Northlake
+Medicaid only,2022,kept,solid,500,10,38,Methodist Northlake
+Medicaid only,2022,kept,solid,1000,3,38,Methodist Northlake
+Medicaid only,2022,kept,solid,1000,5,38,Methodist Northlake
+Medicaid only,2022,kept,solid,1000,10,38,Methodist Northlake
+Medicaid only,2022,left out,state,300,3,38,Methodist Northlake
+Medicaid only,2022,left out,state,300,5,38,Methodist Northlake
+Medicaid only,2022,left out,state,300,10,38,Methodist Northlake
+Medicaid only,2022,left out,state,500,3,38,Methodist Northlake
+Medicaid only,2022,left out,state,500,5,38,Methodist Northlake
+Medicaid only,2022,left out,state,500,10,38,Methodist Northlake
+Medicaid only,2022,left out,state,1000,3,38,Methodist Northlake
+Medicaid only,2022,left out,state,1000,5,38,Methodist Northlake
+Medicaid only,2022,left out,state,1000,10,38,Methodist Northlake
+Medicaid only,2022,left out,others,300,3,38,Methodist Northlake
+Medicaid only,2022,left out,others,300,5,38,Methodist Northlake
+Medicaid only,2022,left out,others,300,10,38,Methodist Northlake
+Medicaid only,2022,left out,others,500,3,38,Methodist Northlake
+Medicaid only,2022,left out,others,500,5,38,Methodist Northlake
+Medicaid only,2022,left out,others,500,10,38,Methodist Northlake
+Medicaid only,2022,left out,others,1000,3,38,Methodist Northlake
+Medicaid only,2022,left out,others,1000,5,38,Methodist Northlake
+Medicaid only,2022,left out,others,1000,10,38,Methodist Northlake
+Medicaid only,2022,left out,solid,300,3,38,Methodist Northlake
+Medicaid only,2022,left out,solid,300,5,38,Methodist Northlake
+Medicaid only,2022,left out,solid,300,10,38,Methodist Northlake
+Medicaid only,2022,left out,solid,500,3,38,Methodist Northlake
+Medicaid only,2022,left out,solid,500,5,38,Methodist Northlake
+Medicaid only,2022,left out,solid,500,10,38,Methodist Northlake
+Medicaid only,2022,left out,solid,1000,3,38,Methodist Northlake
+Medicaid only,2022,left out,solid,1000,5,38,Methodist Northlake
+Medicaid only,2022,left out,solid,1000,10,38,Methodist Northlake
+Medicaid only,2023,kept,state,300,3,49,Methodist Southlake
+Medicaid only,2023,kept,state,300,5,49,Methodist Southlake
+Medicaid only,2023,kept,state,300,10,49,Methodist Southlake
+Medicaid only,2023,kept,state,500,3,49,Methodist Southlake
+Medicaid only,2023,kept,state,500,5,49,Methodist Southlake
+Medicaid only,2023,kept,state,500,10,49,Methodist Southlake
+Medicaid only,2023,kept,state,1000,3,49,Methodist Southlake
+Medicaid only,2023,kept,state,1000,5,49,Methodist Southlake
+Medicaid only,2023,kept,state,1000,10,49,Methodist Southlake
+Medicaid only,2023,kept,others,300,3,49,Methodist Southlake
+Medicaid only,2023,kept,others,300,5,49,Methodist Southlake
+Medicaid only,2023,kept,others,300,10,49,Methodist Southlake
+Medicaid only,2023,kept,others,500,3,49,Methodist Southlake
+Medicaid only,2023,kept,others,500,5,49,Methodist Southlake
+Medicaid only,2023,kept,others,500,10,49,Methodist Southlake
+Medicaid only,2023,kept,others,1000,3,49,Methodist Southlake
+Medicaid only,2023,kept,others,1000,5,49,Methodist Southlake
+Medicaid only,2023,kept,others,1000,10,49,Methodist Southlake
+Medicaid only,2023,kept,solid,300,3,38,Methodist Northlake
+Medicaid only,2023,kept,solid,300,5,49,Methodist Southlake
+Medicaid only,2023,kept,solid,300,10,49,Methodist Southlake
+Medicaid only,2023,kept,solid,500,3,38,Methodist Northlake
+Medicaid only,2023,kept,solid,500,5,49,Methodist Southlake
+Medicaid only,2023,kept,solid,500,10,49,Methodist Southlake
+Medicaid only,2023,kept,solid,1000,3,38,Methodist Northlake
+Medicaid only,2023,kept,solid,1000,5,49,Methodist Southlake
+Medicaid only,2023,kept,solid,1000,10,49,Methodist Southlake
+Medicaid only,2023,left out,state,300,3,49,Methodist Southlake
+Medicaid only,2023,left out,state,300,5,49,Methodist Southlake
+Medicaid only,2023,left out,state,300,10,49,Methodist Southlake
+Medicaid only,2023,left out,state,500,3,49,Methodist Southlake
+Medicaid only,2023,left out,state,500,5,49,Methodist Southlake
+Medicaid only,2023,left out,state,500,10,49,Methodist Southlake
+Medicaid only,2023,left out,state,1000,3,49,Methodist Southlake
+Medicaid only,2023,left out,state,1000,5,49,Methodist Southlake
+Medicaid only,2023,left out,state,1000,10,49,Methodist Southlake
+Medicaid only,2023,left out,others,300,3,49,Methodist Southlake
+Medicaid only,2023,left out,others,300,5,49,Methodist Southlake
+Medicaid only,2023,left out,others,300,10,49,Methodist Southlake
+Medicaid only,2023,left out,others,500,3,49,Methodist Southlake
+Medicaid only,2023,left out,others,500,5,49,Methodist Southlake
+Medicaid only,2023,left out,others,500,10,49,Methodist Southlake
+Medicaid only,2023,left out,others,1000,3,49,Methodist Southlake
+Medicaid only,2023,left out,others,1000,5,49,Methodist Southlake
+Medicaid only,2023,left out,others,1000,10,49,Methodist Southlake
+Medicaid only,2023,left out,solid,300,3,38,Methodist Northlake
+Medicaid only,2023,left out,solid,300,5,49,Methodist Southlake
+Medicaid only,2023,left out,solid,300,10,49,Methodist Southlake
+Medicaid only,2023,left out,solid,500,3,38,Methodist Northlake
+Medicaid only,2023,left out,solid,500,5,49,Methodist Southlake
+Medicaid only,2023,left out,solid,500,10,49,Methodist Southlake
+Medicaid only,2023,left out,solid,1000,3,38,Methodist Northlake
+Medicaid only,2023,left out,solid,1000,5,49,Methodist Southlake
+Medicaid only,2023,left out,solid,1000,10,49,Methodist Southlake
+Medicaid only,2024,kept,state,300,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,state,300,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,state,300,10,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,state,500,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,state,500,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,state,500,10,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,state,1000,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,state,1000,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,state,1000,10,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,300,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,300,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,300,10,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,500,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,500,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,500,10,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,1000,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,1000,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,others,1000,10,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,300,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,300,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,300,10,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,500,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,500,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,500,10,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,1000,3,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,1000,5,55,St. Vincent Indianapolis
+Medicaid only,2024,kept,solid,1000,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,300,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,300,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,300,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,500,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,500,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,500,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,1000,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,1000,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,state,1000,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,300,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,300,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,300,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,500,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,500,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,500,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,1000,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,1000,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,others,1000,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,300,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,300,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,300,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,500,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,500,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,500,10,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,1000,3,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,1000,5,55,St. Vincent Indianapolis
+Medicaid only,2024,left out,solid,1000,10,55,St. Vincent Indianapolis
+Medicaid only,2025,kept,state,300,3,1,IU Health University
+Medicaid only,2025,kept,state,300,5,1,IU Health University
+Medicaid only,2025,kept,state,300,10,1,IU Health University
+Medicaid only,2025,kept,state,500,3,1,IU Health University
+Medicaid only,2025,kept,state,500,5,1,IU Health University
+Medicaid only,2025,kept,state,500,10,1,IU Health University
+Medicaid only,2025,kept,state,1000,3,1,IU Health University
+Medicaid only,2025,kept,state,1000,5,1,IU Health University
+Medicaid only,2025,kept,state,1000,10,1,IU Health University
+Medicaid only,2025,kept,others,300,3,1,IU Health University
+Medicaid only,2025,kept,others,300,5,1,IU Health University
+Medicaid only,2025,kept,others,300,10,1,IU Health University
+Medicaid only,2025,kept,others,500,3,1,IU Health University
+Medicaid only,2025,kept,others,500,5,1,IU Health University
+Medicaid only,2025,kept,others,500,10,1,IU Health University
+Medicaid only,2025,kept,others,1000,3,1,IU Health University
+Medicaid only,2025,kept,others,1000,5,1,IU Health University
+Medicaid only,2025,kept,others,1000,10,1,IU Health University
+Medicaid only,2025,kept,solid,300,3,1,IU Health University
+Medicaid only,2025,kept,solid,300,5,1,IU Health University
+Medicaid only,2025,kept,solid,300,10,1,IU Health University
+Medicaid only,2025,kept,solid,500,3,1,IU Health University
+Medicaid only,2025,kept,solid,500,5,1,IU Health University
+Medicaid only,2025,kept,solid,500,10,1,IU Health University
+Medicaid only,2025,kept,solid,1000,3,53,IU Health Methodist
+Medicaid only,2025,kept,solid,1000,5,53,IU Health Methodist
+Medicaid only,2025,kept,solid,1000,10,53,IU Health Methodist
+Medicaid only,2025,left out,state,300,3,1,IU Health University
+Medicaid only,2025,left out,state,300,5,1,IU Health University
+Medicaid only,2025,left out,state,300,10,1,IU Health University
+Medicaid only,2025,left out,state,500,3,1,IU Health University
+Medicaid only,2025,left out,state,500,5,1,IU Health University
+Medicaid only,2025,left out,state,500,10,1,IU Health University
+Medicaid only,2025,left out,state,1000,3,1,IU Health University
+Medicaid only,2025,left out,state,1000,5,1,IU Health University
+Medicaid only,2025,left out,state,1000,10,1,IU Health University
+Medicaid only,2025,left out,others,300,3,1,IU Health University
+Medicaid only,2025,left out,others,300,5,1,IU Health University
+Medicaid only,2025,left out,others,300,10,1,IU Health University
+Medicaid only,2025,left out,others,500,3,1,IU Health University
+Medicaid only,2025,left out,others,500,5,1,IU Health University
+Medicaid only,2025,left out,others,500,10,1,IU Health University
+Medicaid only,2025,left out,others,1000,3,1,IU Health University
+Medicaid only,2025,left out,others,1000,5,1,IU Health University
+Medicaid only,2025,left out,others,1000,10,1,IU Health University
+Medicaid only,2025,left out,solid,300,3,53,IU Health Methodist
+Medicaid only,2025,left out,solid,300,5,1,IU Health University
+Medicaid only,2025,left out,solid,300,10,1,IU Health University
+Medicaid only,2025,left out,solid,500,3,53,IU Health Methodist
+Medicaid only,2025,left out,solid,500,5,1,IU Health University
+Medicaid only,2025,left out,solid,500,10,1,IU Health University
+Medicaid only,2025,left out,solid,1000,3,53,IU Health Methodist
+Medicaid only,2025,left out,solid,1000,5,53,IU Health Methodist
+Medicaid only,2025,left out,solid,1000,10,53,IU Health Methodist
+Commercial only,2021,kept,state,300,3,1,IU Health University
+Commercial only,2021,kept,state,300,5,1,IU Health University
+Commercial only,2021,kept,state,300,10,1,IU Health University
+Commercial only,2021,kept,state,500,3,1,IU Health University
+Commercial only,2021,kept,state,500,5,1,IU Health University
+Commercial only,2021,kept,state,500,10,1,IU Health University
+Commercial only,2021,kept,state,1000,3,1,IU Health University
+Commercial only,2021,kept,state,1000,5,1,IU Health University
+Commercial only,2021,kept,state,1000,10,1,IU Health University
+Commercial only,2021,kept,others,300,3,1,IU Health University
+Commercial only,2021,kept,others,300,5,1,IU Health University
+Commercial only,2021,kept,others,300,10,1,IU Health University
+Commercial only,2021,kept,others,500,3,1,IU Health University
+Commercial only,2021,kept,others,500,5,1,IU Health University
+Commercial only,2021,kept,others,500,10,1,IU Health University
+Commercial only,2021,kept,others,1000,3,1,IU Health University
+Commercial only,2021,kept,others,1000,5,1,IU Health University
+Commercial only,2021,kept,others,1000,10,1,IU Health University
+Commercial only,2021,kept,solid,300,3,1,IU Health University
+Commercial only,2021,kept,solid,300,5,1,IU Health University
+Commercial only,2021,kept,solid,300,10,1,IU Health University
+Commercial only,2021,kept,solid,500,3,1,IU Health University
+Commercial only,2021,kept,solid,500,5,1,IU Health University
+Commercial only,2021,kept,solid,500,10,1,IU Health University
+Commercial only,2021,kept,solid,1000,3,1,IU Health University
+Commercial only,2021,kept,solid,1000,5,1,IU Health University
+Commercial only,2021,kept,solid,1000,10,1,IU Health University
+Commercial only,2021,left out,state,300,3,1,IU Health University
+Commercial only,2021,left out,state,300,5,1,IU Health University
+Commercial only,2021,left out,state,300,10,1,IU Health University
+Commercial only,2021,left out,state,500,3,1,IU Health University
+Commercial only,2021,left out,state,500,5,1,IU Health University
+Commercial only,2021,left out,state,500,10,1,IU Health University
+Commercial only,2021,left out,state,1000,3,1,IU Health University
+Commercial only,2021,left out,state,1000,5,1,IU Health University
+Commercial only,2021,left out,state,1000,10,1,IU Health University
+Commercial only,2021,left out,others,300,3,1,IU Health University
+Commercial only,2021,left out,others,300,5,1,IU Health University
+Commercial only,2021,left out,others,300,10,1,IU Health University
+Commercial only,2021,left out,others,500,3,1,IU Health University
+Commercial only,2021,left out,others,500,5,1,IU Health University
+Commercial only,2021,left out,others,500,10,1,IU Health University
+Commercial only,2021,left out,others,1000,3,1,IU Health University
+Commercial only,2021,left out,others,1000,5,1,IU Health University
+Commercial only,2021,left out,others,1000,10,1,IU Health University
+Commercial only,2021,left out,solid,300,3,1,IU Health University
+Commercial only,2021,left out,solid,300,5,1,IU Health University
+Commercial only,2021,left out,solid,300,10,1,IU Health University
+Commercial only,2021,left out,solid,500,3,1,IU Health University
+Commercial only,2021,left out,solid,500,5,1,IU Health University
+Commercial only,2021,left out,solid,500,10,1,IU Health University
+Commercial only,2021,left out,solid,1000,3,1,IU Health University
+Commercial only,2021,left out,solid,1000,5,1,IU Health University
+Commercial only,2021,left out,solid,1000,10,1,IU Health University
+Commercial only,2022,kept,state,300,3,1,IU Health University
+Commercial only,2022,kept,state,300,5,49,Methodist Southlake
+Commercial only,2022,kept,state,300,10,49,Methodist Southlake
+Commercial only,2022,kept,state,500,3,1,IU Health University
+Commercial only,2022,kept,state,500,5,49,Methodist Southlake
+Commercial only,2022,kept,state,500,10,49,Methodist Southlake
+Commercial only,2022,kept,state,1000,3,1,IU Health University
+Commercial only,2022,kept,state,1000,5,1,IU Health University
+Commercial only,2022,kept,state,1000,10,1,IU Health University
+Commercial only,2022,kept,others,300,3,53,IU Health Methodist
+Commercial only,2022,kept,others,300,5,53,IU Health Methodist
+Commercial only,2022,kept,others,300,10,53,IU Health Methodist
+Commercial only,2022,kept,others,500,3,53,IU Health Methodist
+Commercial only,2022,kept,others,500,5,53,IU Health Methodist
+Commercial only,2022,kept,others,500,10,53,IU Health Methodist
+Commercial only,2022,kept,others,1000,3,53,IU Health Methodist
+Commercial only,2022,kept,others,1000,5,53,IU Health Methodist
+Commercial only,2022,kept,others,1000,10,53,IU Health Methodist
+Commercial only,2022,kept,solid,300,3,1,IU Health University
+Commercial only,2022,kept,solid,300,5,1,IU Health University
+Commercial only,2022,kept,solid,300,10,1,IU Health University
+Commercial only,2022,kept,solid,500,3,1,IU Health University
+Commercial only,2022,kept,solid,500,5,1,IU Health University
+Commercial only,2022,kept,solid,500,10,1,IU Health University
+Commercial only,2022,kept,solid,1000,3,1,IU Health University
+Commercial only,2022,kept,solid,1000,5,1,IU Health University
+Commercial only,2022,kept,solid,1000,10,1,IU Health University
+Commercial only,2022,left out,state,300,3,1,IU Health University
+Commercial only,2022,left out,state,300,5,49,Methodist Southlake
+Commercial only,2022,left out,state,300,10,49,Methodist Southlake
+Commercial only,2022,left out,state,500,3,1,IU Health University
+Commercial only,2022,left out,state,500,5,49,Methodist Southlake
+Commercial only,2022,left out,state,500,10,49,Methodist Southlake
+Commercial only,2022,left out,state,1000,3,1,IU Health University
+Commercial only,2022,left out,state,1000,5,1,IU Health University
+Commercial only,2022,left out,state,1000,10,1,IU Health University
+Commercial only,2022,left out,others,300,3,53,IU Health Methodist
+Commercial only,2022,left out,others,300,5,53,IU Health Methodist
+Commercial only,2022,left out,others,300,10,53,IU Health Methodist
+Commercial only,2022,left out,others,500,3,53,IU Health Methodist
+Commercial only,2022,left out,others,500,5,53,IU Health Methodist
+Commercial only,2022,left out,others,500,10,53,IU Health Methodist
+Commercial only,2022,left out,others,1000,3,53,IU Health Methodist
+Commercial only,2022,left out,others,1000,5,53,IU Health Methodist
+Commercial only,2022,left out,others,1000,10,53,IU Health Methodist
+Commercial only,2022,left out,solid,300,3,1,IU Health University
+Commercial only,2022,left out,solid,300,5,1,IU Health University
+Commercial only,2022,left out,solid,300,10,1,IU Health University
+Commercial only,2022,left out,solid,500,3,1,IU Health University
+Commercial only,2022,left out,solid,500,5,1,IU Health University
+Commercial only,2022,left out,solid,500,10,1,IU Health University
+Commercial only,2022,left out,solid,1000,3,1,IU Health University
+Commercial only,2022,left out,solid,1000,5,1,IU Health University
+Commercial only,2022,left out,solid,1000,10,1,IU Health University
+Commercial only,2023,kept,state,300,3,1,IU Health University
+Commercial only,2023,kept,state,300,5,1,IU Health University
+Commercial only,2023,kept,state,300,10,38,Methodist Northlake
+Commercial only,2023,kept,state,500,3,1,IU Health University
+Commercial only,2023,kept,state,500,5,1,IU Health University
+Commercial only,2023,kept,state,500,10,1,IU Health University
+Commercial only,2023,kept,state,1000,3,1,IU Health University
+Commercial only,2023,kept,state,1000,5,1,IU Health University
+Commercial only,2023,kept,state,1000,10,1,IU Health University
+Commercial only,2023,kept,others,300,3,1,IU Health University
+Commercial only,2023,kept,others,300,5,1,IU Health University
+Commercial only,2023,kept,others,300,10,38,Methodist Northlake
+Commercial only,2023,kept,others,500,3,1,IU Health University
+Commercial only,2023,kept,others,500,5,1,IU Health University
+Commercial only,2023,kept,others,500,10,1,IU Health University
+Commercial only,2023,kept,others,1000,3,1,IU Health University
+Commercial only,2023,kept,others,1000,5,1,IU Health University
+Commercial only,2023,kept,others,1000,10,1,IU Health University
+Commercial only,2023,kept,solid,300,3,53,IU Health Methodist
+Commercial only,2023,kept,solid,300,5,53,IU Health Methodist
+Commercial only,2023,kept,solid,300,10,38,Methodist Northlake
+Commercial only,2023,kept,solid,500,3,53,IU Health Methodist
+Commercial only,2023,kept,solid,500,5,53,IU Health Methodist
+Commercial only,2023,kept,solid,500,10,53,IU Health Methodist
+Commercial only,2023,kept,solid,1000,3,53,IU Health Methodist
+Commercial only,2023,kept,solid,1000,5,53,IU Health Methodist
+Commercial only,2023,kept,solid,1000,10,53,IU Health Methodist
+Commercial only,2023,left out,state,300,3,1,IU Health University
+Commercial only,2023,left out,state,300,5,1,IU Health University
+Commercial only,2023,left out,state,300,10,38,Methodist Northlake
+Commercial only,2023,left out,state,500,3,1,IU Health University
+Commercial only,2023,left out,state,500,5,1,IU Health University
+Commercial only,2023,left out,state,500,10,1,IU Health University
+Commercial only,2023,left out,state,1000,3,1,IU Health University
+Commercial only,2023,left out,state,1000,5,1,IU Health University
+Commercial only,2023,left out,state,1000,10,1,IU Health University
+Commercial only,2023,left out,others,300,3,1,IU Health University
+Commercial only,2023,left out,others,300,5,1,IU Health University
+Commercial only,2023,left out,others,300,10,1,IU Health University
+Commercial only,2023,left out,others,500,3,1,IU Health University
+Commercial only,2023,left out,others,500,5,1,IU Health University
+Commercial only,2023,left out,others,500,10,1,IU Health University
+Commercial only,2023,left out,others,1000,3,1,IU Health University
+Commercial only,2023,left out,others,1000,5,1,IU Health University
+Commercial only,2023,left out,others,1000,10,1,IU Health University
+Commercial only,2023,left out,solid,300,3,53,IU Health Methodist
+Commercial only,2023,left out,solid,300,5,53,IU Health Methodist
+Commercial only,2023,left out,solid,300,10,38,Methodist Northlake
+Commercial only,2023,left out,solid,500,3,53,IU Health Methodist
+Commercial only,2023,left out,solid,500,5,53,IU Health Methodist
+Commercial only,2023,left out,solid,500,10,53,IU Health Methodist
+Commercial only,2023,left out,solid,1000,3,53,IU Health Methodist
+Commercial only,2023,left out,solid,1000,5,53,IU Health Methodist
+Commercial only,2023,left out,solid,1000,10,53,IU Health Methodist
+Commercial only,2024,kept,state,300,3,1,IU Health University
+Commercial only,2024,kept,state,300,5,1,IU Health University
+Commercial only,2024,kept,state,300,10,1,IU Health University
+Commercial only,2024,kept,state,500,3,1,IU Health University
+Commercial only,2024,kept,state,500,5,1,IU Health University
+Commercial only,2024,kept,state,500,10,1,IU Health University
+Commercial only,2024,kept,state,1000,3,1,IU Health University
+Commercial only,2024,kept,state,1000,5,1,IU Health University
+Commercial only,2024,kept,state,1000,10,1,IU Health University
+Commercial only,2024,kept,others,300,3,53,IU Health Methodist
+Commercial only,2024,kept,others,300,5,49,Methodist Southlake
+Commercial only,2024,kept,others,300,10,49,Methodist Southlake
+Commercial only,2024,kept,others,500,3,53,IU Health Methodist
+Commercial only,2024,kept,others,500,5,49,Methodist Southlake
+Commercial only,2024,kept,others,500,10,49,Methodist Southlake
+Commercial only,2024,kept,others,1000,3,53,IU Health Methodist
+Commercial only,2024,kept,others,1000,5,49,Methodist Southlake
+Commercial only,2024,kept,others,1000,10,49,Methodist Southlake
+Commercial only,2024,kept,solid,300,3,1,IU Health University
+Commercial only,2024,kept,solid,300,5,1,IU Health University
+Commercial only,2024,kept,solid,300,10,1,IU Health University
+Commercial only,2024,kept,solid,500,3,1,IU Health University
+Commercial only,2024,kept,solid,500,5,1,IU Health University
+Commercial only,2024,kept,solid,500,10,1,IU Health University
+Commercial only,2024,kept,solid,1000,3,1,IU Health University
+Commercial only,2024,kept,solid,1000,5,1,IU Health University
+Commercial only,2024,kept,solid,1000,10,1,IU Health University
+Commercial only,2024,left out,state,300,3,1,IU Health University
+Commercial only,2024,left out,state,300,5,1,IU Health University
+Commercial only,2024,left out,state,300,10,1,IU Health University
+Commercial only,2024,left out,state,500,3,1,IU Health University
+Commercial only,2024,left out,state,500,5,1,IU Health University
+Commercial only,2024,left out,state,500,10,1,IU Health University
+Commercial only,2024,left out,state,1000,3,1,IU Health University
+Commercial only,2024,left out,state,1000,5,1,IU Health University
+Commercial only,2024,left out,state,1000,10,1,IU Health University
+Commercial only,2024,left out,others,300,3,1,IU Health University
+Commercial only,2024,left out,others,300,5,1,IU Health University
+Commercial only,2024,left out,others,300,10,1,IU Health University
+Commercial only,2024,left out,others,500,3,1,IU Health University
+Commercial only,2024,left out,others,500,5,1,IU Health University
+Commercial only,2024,left out,others,500,10,1,IU Health University
+Commercial only,2024,left out,others,1000,3,1,IU Health University
+Commercial only,2024,left out,others,1000,5,1,IU Health University
+Commercial only,2024,left out,others,1000,10,1,IU Health University
+Commercial only,2024,left out,solid,300,3,1,IU Health University
+Commercial only,2024,left out,solid,300,5,1,IU Health University
+Commercial only,2024,left out,solid,300,10,1,IU Health University
+Commercial only,2024,left out,solid,500,3,1,IU Health University
+Commercial only,2024,left out,solid,500,5,1,IU Health University
+Commercial only,2024,left out,solid,500,10,1,IU Health University
+Commercial only,2024,left out,solid,1000,3,1,IU Health University
+Commercial only,2024,left out,solid,1000,5,1,IU Health University
+Commercial only,2024,left out,solid,1000,10,1,IU Health University
+Commercial only,2025,kept,state,300,3,1,IU Health University
+Commercial only,2025,kept,state,300,5,1,IU Health University
+Commercial only,2025,kept,state,300,10,1,IU Health University
+Commercial only,2025,kept,state,500,3,1,IU Health University
+Commercial only,2025,kept,state,500,5,1,IU Health University
+Commercial only,2025,kept,state,500,10,1,IU Health University
+Commercial only,2025,kept,state,1000,3,1,IU Health University
+Commercial only,2025,kept,state,1000,5,1,IU Health University
+Commercial only,2025,kept,state,1000,10,1,IU Health University
+Commercial only,2025,kept,others,300,3,1,IU Health University
+Commercial only,2025,kept,others,300,5,1,IU Health University
+Commercial only,2025,kept,others,300,10,1,IU Health University
+Commercial only,2025,kept,others,500,3,1,IU Health University
+Commercial only,2025,kept,others,500,5,1,IU Health University
+Commercial only,2025,kept,others,500,10,1,IU Health University
+Commercial only,2025,kept,others,1000,3,1,IU Health University
+Commercial only,2025,kept,others,1000,5,1,IU Health University
+Commercial only,2025,kept,others,1000,10,1,IU Health University
+Commercial only,2025,kept,solid,300,3,1,IU Health University
+Commercial only,2025,kept,solid,300,5,1,IU Health University
+Commercial only,2025,kept,solid,300,10,1,IU Health University
+Commercial only,2025,kept,solid,500,3,1,IU Health University
+Commercial only,2025,kept,solid,500,5,1,IU Health University
+Commercial only,2025,kept,solid,500,10,1,IU Health University
+Commercial only,2025,kept,solid,1000,3,1,IU Health University
+Commercial only,2025,kept,solid,1000,5,1,IU Health University
+Commercial only,2025,kept,solid,1000,10,1,IU Health University
+Commercial only,2025,left out,state,300,3,1,IU Health University
+Commercial only,2025,left out,state,300,5,1,IU Health University
+Commercial only,2025,left out,state,300,10,1,IU Health University
+Commercial only,2025,left out,state,500,3,1,IU Health University
+Commercial only,2025,left out,state,500,5,1,IU Health University
+Commercial only,2025,left out,state,500,10,1,IU Health University
+Commercial only,2025,left out,state,1000,3,1,IU Health University
+Commercial only,2025,left out,state,1000,5,1,IU Health University
+Commercial only,2025,left out,state,1000,10,1,IU Health University
+Commercial only,2025,left out,others,300,3,1,IU Health University
+Commercial only,2025,left out,others,300,5,1,IU Health University
+Commercial only,2025,left out,others,300,10,1,IU Health University
+Commercial only,2025,left out,others,500,3,1,IU Health University
+Commercial only,2025,left out,others,500,5,1,IU Health University
+Commercial only,2025,left out,others,500,10,1,IU Health University
+Commercial only,2025,left out,others,1000,3,1,IU Health University
+Commercial only,2025,left out,others,1000,5,1,IU Health University
+Commercial only,2025,left out,others,1000,10,1,IU Health University
+Commercial only,2025,left out,solid,300,3,1,IU Health University
+Commercial only,2025,left out,solid,300,5,1,IU Health University
+Commercial only,2025,left out,solid,300,10,1,IU Health University
+Commercial only,2025,left out,solid,500,3,1,IU Health University
+Commercial only,2025,left out,solid,500,5,1,IU Health University
+Commercial only,2025,left out,solid,500,10,1,IU Health University
+Commercial only,2025,left out,solid,1000,3,1,IU Health University
+Commercial only,2025,left out,solid,1000,5,1,IU Health University
+Commercial only,2025,left out,solid,1000,10,1,IU Health University
+Medicare Advantage + Medicaid,2021,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2021,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2022,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2023,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2024,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Medicaid,2025,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2021,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2022,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2023,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2024,left out,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,kept,solid,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,state,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,others,1000,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,300,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,300,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,300,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,500,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,500,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,500,10,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,1000,3,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,1000,5,49,Methodist Southlake
+Medicare Advantage + Commercial,2025,left out,solid,1000,10,49,Methodist Southlake
+Medicaid + Commercial,2021,kept,state,300,3,1,IU Health University
+Medicaid + Commercial,2021,kept,state,300,5,38,Methodist Northlake
+Medicaid + Commercial,2021,kept,state,300,10,38,Methodist Northlake
+Medicaid + Commercial,2021,kept,state,500,3,1,IU Health University
+Medicaid + Commercial,2021,kept,state,500,5,38,Methodist Northlake
+Medicaid + Commercial,2021,kept,state,500,10,38,Methodist Northlake
+Medicaid + Commercial,2021,kept,state,1000,3,1,IU Health University
+Medicaid + Commercial,2021,kept,state,1000,5,38,Methodist Northlake
+Medicaid + Commercial,2021,kept,state,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2021,kept,others,300,3,1,IU Health University
+Medicaid + Commercial,2021,kept,others,300,5,1,IU Health University
+Medicaid + Commercial,2021,kept,others,300,10,1,IU Health University
+Medicaid + Commercial,2021,kept,others,500,3,1,IU Health University
+Medicaid + Commercial,2021,kept,others,500,5,1,IU Health University
+Medicaid + Commercial,2021,kept,others,500,10,1,IU Health University
+Medicaid + Commercial,2021,kept,others,1000,3,1,IU Health University
+Medicaid + Commercial,2021,kept,others,1000,5,1,IU Health University
+Medicaid + Commercial,2021,kept,others,1000,10,1,IU Health University
+Medicaid + Commercial,2021,kept,solid,300,3,1,IU Health University
+Medicaid + Commercial,2021,kept,solid,300,5,1,IU Health University
+Medicaid + Commercial,2021,kept,solid,300,10,38,Methodist Northlake
+Medicaid + Commercial,2021,kept,solid,500,3,1,IU Health University
+Medicaid + Commercial,2021,kept,solid,500,5,1,IU Health University
+Medicaid + Commercial,2021,kept,solid,500,10,38,Methodist Northlake
+Medicaid + Commercial,2021,kept,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2021,kept,solid,1000,5,1,IU Health University
+Medicaid + Commercial,2021,kept,solid,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,state,300,3,1,IU Health University
+Medicaid + Commercial,2021,left out,state,300,5,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,state,300,10,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,state,500,3,1,IU Health University
+Medicaid + Commercial,2021,left out,state,500,5,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,state,500,10,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,state,1000,3,1,IU Health University
+Medicaid + Commercial,2021,left out,state,1000,5,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,state,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,others,300,3,1,IU Health University
+Medicaid + Commercial,2021,left out,others,300,5,1,IU Health University
+Medicaid + Commercial,2021,left out,others,300,10,1,IU Health University
+Medicaid + Commercial,2021,left out,others,500,3,1,IU Health University
+Medicaid + Commercial,2021,left out,others,500,5,1,IU Health University
+Medicaid + Commercial,2021,left out,others,500,10,1,IU Health University
+Medicaid + Commercial,2021,left out,others,1000,3,1,IU Health University
+Medicaid + Commercial,2021,left out,others,1000,5,1,IU Health University
+Medicaid + Commercial,2021,left out,others,1000,10,1,IU Health University
+Medicaid + Commercial,2021,left out,solid,300,3,1,IU Health University
+Medicaid + Commercial,2021,left out,solid,300,5,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,solid,300,10,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,solid,500,3,1,IU Health University
+Medicaid + Commercial,2021,left out,solid,500,5,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,solid,500,10,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2021,left out,solid,1000,5,38,Methodist Northlake
+Medicaid + Commercial,2021,left out,solid,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,state,300,3,1,IU Health University
+Medicaid + Commercial,2022,kept,state,300,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,state,300,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,state,500,3,1,IU Health University
+Medicaid + Commercial,2022,kept,state,500,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,state,500,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,state,1000,3,1,IU Health University
+Medicaid + Commercial,2022,kept,state,1000,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,state,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,others,300,3,53,IU Health Methodist
+Medicaid + Commercial,2022,kept,others,300,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,others,300,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,others,500,3,53,IU Health Methodist
+Medicaid + Commercial,2022,kept,others,500,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,others,500,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,others,1000,3,53,IU Health Methodist
+Medicaid + Commercial,2022,kept,others,1000,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,others,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,solid,300,3,1,IU Health University
+Medicaid + Commercial,2022,kept,solid,300,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,solid,300,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,solid,500,3,1,IU Health University
+Medicaid + Commercial,2022,kept,solid,500,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,solid,500,10,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2022,kept,solid,1000,5,38,Methodist Northlake
+Medicaid + Commercial,2022,kept,solid,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,state,300,3,1,IU Health University
+Medicaid + Commercial,2022,left out,state,300,5,1,IU Health University
+Medicaid + Commercial,2022,left out,state,300,10,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,state,500,3,1,IU Health University
+Medicaid + Commercial,2022,left out,state,500,5,1,IU Health University
+Medicaid + Commercial,2022,left out,state,500,10,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,state,1000,3,1,IU Health University
+Medicaid + Commercial,2022,left out,state,1000,5,1,IU Health University
+Medicaid + Commercial,2022,left out,state,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,others,300,3,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,others,300,5,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,others,300,10,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,others,500,3,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,others,500,5,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,others,500,10,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,others,1000,3,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,others,1000,5,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,others,1000,10,53,IU Health Methodist
+Medicaid + Commercial,2022,left out,solid,300,3,1,IU Health University
+Medicaid + Commercial,2022,left out,solid,300,5,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,solid,300,10,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,solid,500,3,1,IU Health University
+Medicaid + Commercial,2022,left out,solid,500,5,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,solid,500,10,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2022,left out,solid,1000,5,38,Methodist Northlake
+Medicaid + Commercial,2022,left out,solid,1000,10,38,Methodist Northlake
+Medicaid + Commercial,2023,kept,state,300,3,1,IU Health University
+Medicaid + Commercial,2023,kept,state,300,5,1,IU Health University
+Medicaid + Commercial,2023,kept,state,300,10,1,IU Health University
+Medicaid + Commercial,2023,kept,state,500,3,1,IU Health University
+Medicaid + Commercial,2023,kept,state,500,5,1,IU Health University
+Medicaid + Commercial,2023,kept,state,500,10,1,IU Health University
+Medicaid + Commercial,2023,kept,state,1000,3,1,IU Health University
+Medicaid + Commercial,2023,kept,state,1000,5,1,IU Health University
+Medicaid + Commercial,2023,kept,state,1000,10,1,IU Health University
+Medicaid + Commercial,2023,kept,others,300,3,1,IU Health University
+Medicaid + Commercial,2023,kept,others,300,5,1,IU Health University
+Medicaid + Commercial,2023,kept,others,300,10,1,IU Health University
+Medicaid + Commercial,2023,kept,others,500,3,1,IU Health University
+Medicaid + Commercial,2023,kept,others,500,5,1,IU Health University
+Medicaid + Commercial,2023,kept,others,500,10,1,IU Health University
+Medicaid + Commercial,2023,kept,others,1000,3,1,IU Health University
+Medicaid + Commercial,2023,kept,others,1000,5,1,IU Health University
+Medicaid + Commercial,2023,kept,others,1000,10,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,300,3,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,300,5,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,300,10,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,500,3,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,500,5,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,500,10,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,1000,5,1,IU Health University
+Medicaid + Commercial,2023,kept,solid,1000,10,1,IU Health University
+Medicaid + Commercial,2023,left out,state,300,3,1,IU Health University
+Medicaid + Commercial,2023,left out,state,300,5,1,IU Health University
+Medicaid + Commercial,2023,left out,state,300,10,1,IU Health University
+Medicaid + Commercial,2023,left out,state,500,3,1,IU Health University
+Medicaid + Commercial,2023,left out,state,500,5,1,IU Health University
+Medicaid + Commercial,2023,left out,state,500,10,1,IU Health University
+Medicaid + Commercial,2023,left out,state,1000,3,1,IU Health University
+Medicaid + Commercial,2023,left out,state,1000,5,1,IU Health University
+Medicaid + Commercial,2023,left out,state,1000,10,1,IU Health University
+Medicaid + Commercial,2023,left out,others,300,3,1,IU Health University
+Medicaid + Commercial,2023,left out,others,300,5,1,IU Health University
+Medicaid + Commercial,2023,left out,others,300,10,1,IU Health University
+Medicaid + Commercial,2023,left out,others,500,3,1,IU Health University
+Medicaid + Commercial,2023,left out,others,500,5,1,IU Health University
+Medicaid + Commercial,2023,left out,others,500,10,1,IU Health University
+Medicaid + Commercial,2023,left out,others,1000,3,1,IU Health University
+Medicaid + Commercial,2023,left out,others,1000,5,1,IU Health University
+Medicaid + Commercial,2023,left out,others,1000,10,1,IU Health University
+Medicaid + Commercial,2023,left out,solid,300,3,53,IU Health Methodist
+Medicaid + Commercial,2023,left out,solid,300,5,53,IU Health Methodist
+Medicaid + Commercial,2023,left out,solid,300,10,53,IU Health Methodist
+Medicaid + Commercial,2023,left out,solid,500,3,53,IU Health Methodist
+Medicaid + Commercial,2023,left out,solid,500,5,53,IU Health Methodist
+Medicaid + Commercial,2023,left out,solid,500,10,53,IU Health Methodist
+Medicaid + Commercial,2023,left out,solid,1000,3,53,IU Health Methodist
+Medicaid + Commercial,2023,left out,solid,1000,5,53,IU Health Methodist
+Medicaid + Commercial,2023,left out,solid,1000,10,53,IU Health Methodist
+Medicaid + Commercial,2024,kept,state,300,3,1,IU Health University
+Medicaid + Commercial,2024,kept,state,300,5,1,IU Health University
+Medicaid + Commercial,2024,kept,state,300,10,1,IU Health University
+Medicaid + Commercial,2024,kept,state,500,3,1,IU Health University
+Medicaid + Commercial,2024,kept,state,500,5,1,IU Health University
+Medicaid + Commercial,2024,kept,state,500,10,1,IU Health University
+Medicaid + Commercial,2024,kept,state,1000,3,1,IU Health University
+Medicaid + Commercial,2024,kept,state,1000,5,1,IU Health University
+Medicaid + Commercial,2024,kept,state,1000,10,1,IU Health University
+Medicaid + Commercial,2024,kept,others,300,3,53,IU Health Methodist
+Medicaid + Commercial,2024,kept,others,300,5,49,Methodist Southlake
+Medicaid + Commercial,2024,kept,others,300,10,49,Methodist Southlake
+Medicaid + Commercial,2024,kept,others,500,3,53,IU Health Methodist
+Medicaid + Commercial,2024,kept,others,500,5,49,Methodist Southlake
+Medicaid + Commercial,2024,kept,others,500,10,49,Methodist Southlake
+Medicaid + Commercial,2024,kept,others,1000,3,53,IU Health Methodist
+Medicaid + Commercial,2024,kept,others,1000,5,49,Methodist Southlake
+Medicaid + Commercial,2024,kept,others,1000,10,49,Methodist Southlake
+Medicaid + Commercial,2024,kept,solid,300,3,1,IU Health University
+Medicaid + Commercial,2024,kept,solid,300,5,1,IU Health University
+Medicaid + Commercial,2024,kept,solid,300,10,1,IU Health University
+Medicaid + Commercial,2024,kept,solid,500,3,1,IU Health University
+Medicaid + Commercial,2024,kept,solid,500,5,1,IU Health University
+Medicaid + Commercial,2024,kept,solid,500,10,1,IU Health University
+Medicaid + Commercial,2024,kept,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2024,kept,solid,1000,5,1,IU Health University
+Medicaid + Commercial,2024,kept,solid,1000,10,1,IU Health University
+Medicaid + Commercial,2024,left out,state,300,3,1,IU Health University
+Medicaid + Commercial,2024,left out,state,300,5,1,IU Health University
+Medicaid + Commercial,2024,left out,state,300,10,1,IU Health University
+Medicaid + Commercial,2024,left out,state,500,3,1,IU Health University
+Medicaid + Commercial,2024,left out,state,500,5,1,IU Health University
+Medicaid + Commercial,2024,left out,state,500,10,1,IU Health University
+Medicaid + Commercial,2024,left out,state,1000,3,1,IU Health University
+Medicaid + Commercial,2024,left out,state,1000,5,1,IU Health University
+Medicaid + Commercial,2024,left out,state,1000,10,1,IU Health University
+Medicaid + Commercial,2024,left out,others,300,3,1,IU Health University
+Medicaid + Commercial,2024,left out,others,300,5,1,IU Health University
+Medicaid + Commercial,2024,left out,others,300,10,1,IU Health University
+Medicaid + Commercial,2024,left out,others,500,3,1,IU Health University
+Medicaid + Commercial,2024,left out,others,500,5,1,IU Health University
+Medicaid + Commercial,2024,left out,others,500,10,1,IU Health University
+Medicaid + Commercial,2024,left out,others,1000,3,1,IU Health University
+Medicaid + Commercial,2024,left out,others,1000,5,1,IU Health University
+Medicaid + Commercial,2024,left out,others,1000,10,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,300,3,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,300,5,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,300,10,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,500,3,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,500,5,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,500,10,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,1000,5,1,IU Health University
+Medicaid + Commercial,2024,left out,solid,1000,10,1,IU Health University
+Medicaid + Commercial,2025,kept,state,300,3,1,IU Health University
+Medicaid + Commercial,2025,kept,state,300,5,1,IU Health University
+Medicaid + Commercial,2025,kept,state,300,10,1,IU Health University
+Medicaid + Commercial,2025,kept,state,500,3,1,IU Health University
+Medicaid + Commercial,2025,kept,state,500,5,1,IU Health University
+Medicaid + Commercial,2025,kept,state,500,10,1,IU Health University
+Medicaid + Commercial,2025,kept,state,1000,3,1,IU Health University
+Medicaid + Commercial,2025,kept,state,1000,5,1,IU Health University
+Medicaid + Commercial,2025,kept,state,1000,10,1,IU Health University
+Medicaid + Commercial,2025,kept,others,300,3,1,IU Health University
+Medicaid + Commercial,2025,kept,others,300,5,1,IU Health University
+Medicaid + Commercial,2025,kept,others,300,10,1,IU Health University
+Medicaid + Commercial,2025,kept,others,500,3,1,IU Health University
+Medicaid + Commercial,2025,kept,others,500,5,1,IU Health University
+Medicaid + Commercial,2025,kept,others,500,10,1,IU Health University
+Medicaid + Commercial,2025,kept,others,1000,3,1,IU Health University
+Medicaid + Commercial,2025,kept,others,1000,5,1,IU Health University
+Medicaid + Commercial,2025,kept,others,1000,10,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,300,3,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,300,5,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,300,10,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,500,3,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,500,5,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,500,10,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,1000,5,1,IU Health University
+Medicaid + Commercial,2025,kept,solid,1000,10,1,IU Health University
+Medicaid + Commercial,2025,left out,state,300,3,1,IU Health University
+Medicaid + Commercial,2025,left out,state,300,5,1,IU Health University
+Medicaid + Commercial,2025,left out,state,300,10,1,IU Health University
+Medicaid + Commercial,2025,left out,state,500,3,1,IU Health University
+Medicaid + Commercial,2025,left out,state,500,5,1,IU Health University
+Medicaid + Commercial,2025,left out,state,500,10,1,IU Health University
+Medicaid + Commercial,2025,left out,state,1000,3,1,IU Health University
+Medicaid + Commercial,2025,left out,state,1000,5,1,IU Health University
+Medicaid + Commercial,2025,left out,state,1000,10,1,IU Health University
+Medicaid + Commercial,2025,left out,others,300,3,1,IU Health University
+Medicaid + Commercial,2025,left out,others,300,5,1,IU Health University
+Medicaid + Commercial,2025,left out,others,300,10,1,IU Health University
+Medicaid + Commercial,2025,left out,others,500,3,1,IU Health University
+Medicaid + Commercial,2025,left out,others,500,5,1,IU Health University
+Medicaid + Commercial,2025,left out,others,500,10,1,IU Health University
+Medicaid + Commercial,2025,left out,others,1000,3,1,IU Health University
+Medicaid + Commercial,2025,left out,others,1000,5,1,IU Health University
+Medicaid + Commercial,2025,left out,others,1000,10,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,300,3,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,300,5,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,300,10,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,500,3,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,500,5,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,500,10,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,1000,3,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,1000,5,1,IU Health University
+Medicaid + Commercial,2025,left out,solid,1000,10,1,IU Health University

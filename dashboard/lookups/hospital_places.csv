@@ -1,0 +1,162 @@
+HOSPITAL_ID,SHORT_NAME,CITY,COUNTY,HOSPITAL_TYPE,SIZE_GROUP,HOSPITAL_GROUP,LAT,LON
+1,IU Health University,Indianapolis,Marion County,General,Large hospitals,IU Health,39.768,-86.158
+2,Hancock Regional,Greenfield,Hancock County,General,Medium hospitals,All other hospitals,39.785,-85.769
+3,St. Vincent Anderson,Anderson,Madison County,General,Large hospitals,Ascension St. Vincent,40.105,-85.68
+4,Cameron,Angola,Steuben County,General,Medium hospitals,All other hospitals,41.635,-84.999
+5,St. Vincent Warrick,Boonville,Warrick County,General,Small hospitals,Ascension St. Vincent,38.049,-87.274
+7,IU Health Bedford,Bedford,Lawrence County,General,Medium hospitals,IU Health,38.861,-86.487
+8,Margaret Mary Health,Batesville,Ripley County,General,Medium hospitals,All other hospitals,39.3,-85.222
+9,St. Vincent Dunn,Bedford,Lawrence County,General,Small hospitals,Ascension St. Vincent,38.861,-86.487
+11,IU Health Bloomington,Bloomington,Monroe County,General,Large hospitals,IU Health,39.165,-86.526
+12,Bluffton Regional,Bluffton,Wells County,General,Small hospitals,Lutheran Health Network,40.739,-85.172
+14,St. Vincent Clay,Brazil,Clay County,General,Small hospitals,Ascension St. Vincent,39.524,-87.125
+15,Union Hospital Clinton,Clinton,Vermillion County,General,Small hospitals,All other hospitals,39.657,-87.398
+16,Columbus Regional,Columbus,Bartholomew County,General,Large hospitals,All other hospitals,39.201,-85.921
+17,Reid Health Connersville,Connersville,Fayette County,General,Small hospitals,Reid Health,39.641,-85.141
+18,Franciscan Crawfordsville,Crawfordsville,Montgomery County,General,Medium hospitals,Franciscan Health,40.041,-86.874
+19,Harrison County,Corydon,Harrison County,General,Small hospitals,All other hospitals,38.212,-86.122
+20,Adams Memorial,Decatur,Adams County,General,Medium hospitals,All other hospitals,40.831,-84.929
+21,Franciscan Dyer,Dyer,Lake County,General,Large hospitals,Franciscan Health,41.494,-87.522
+22,St. Catherine,East Chicago,Lake County,General,Large hospitals,Powers Health,41.639,-87.455
+23,Elkhart General,Elkhart,Elkhart County,General,Large hospitals,All other hospitals,41.682,-85.977
+24,St. Vincent Mercy,Elwood,Madison County,General,Small hospitals,Ascension St. Vincent,40.277,-85.842
+25,Franciscan Crown Point,Crown Point,Lake County,General,Large hospitals,Franciscan Health,41.417,-87.365
+26,Encompass Deaconess Rehab,Newburgh,Warrick County,Rehab,Medium hospitals,Deaconess,37.944,-87.405
+27,Deaconess Midtown,Evansville,Vanderburgh County,General,Very large hospitals,Deaconess,37.975,-87.556
+28,St. Vincent Evansville,Evansville,Vanderburgh County,General,Very large hospitals,Ascension St. Vincent,37.975,-87.556
+30,Select Rehab Lutheran,Fort Wayne,Allen County,Rehab,Medium hospitals,Lutheran Health Network,41.131,-85.129
+31,Lutheran Fort Wayne,Fort Wayne,Allen County,General,Very large hospitals,Lutheran Health Network,41.131,-85.129
+32,Parkview Randallia,Fort Wayne,Allen County,General,Large hospitals,Parkview,41.131,-85.129
+33,Lutheran Downtown,Fort Wayne,Allen County,General,Medium hospitals,Lutheran Health Network,41.131,-85.129
+34,St. Elizabeth Dearborn,Lawrenceburg,Dearborn County,General,Medium hospitals,All other hospitals,39.091,-84.85
+35,IU Health Frankfort,Frankfort,Clinton County,General,Small hospitals,IU Health,40.279,-86.511
+36,IU Health Paoli,Paoli,Orange County,General,Small hospitals,IU Health,38.556,-86.468
+37,Deaconess Memorial,Jasper,Dubois County,General,Large hospitals,Deaconess,38.391,-86.931
+38,Methodist Northlake,Gary,Lake County,General,Large hospitals,Methodist Hospitals,41.593,-87.346
+41,Putnam County,Greencastle,Putnam County,General,Small hospitals,All other hospitals,39.644,-86.865
+42,Decatur County Memorial,Greensburg,Decatur County,General,Medium hospitals,All other hospitals,39.337,-85.484
+43,Community Howard,Kokomo,Howard County,General,Medium hospitals,Community Health Network,40.486,-86.134
+44,Franciscan Hammond,Hammond,Lake County,General,Small hospitals,Franciscan Health,41.583,-87.5
+45,St. Mary Hobart,Hobart,Lake County,General,Large hospitals,Powers Health,41.532,-87.255
+46,IU Health Blackford,Hartford City,Blackford County,General,Small hospitals,IU Health,40.451,-85.37
+48,Parkview Huntington,Huntington,Huntington County,General,Medium hospitals,Parkview,40.883,-85.497
+49,Methodist Southlake,Merrillville,Lake County,General,Large hospitals,Methodist Hospitals,41.483,-87.333
+50,Parkview Whitley,Columbia City,Whitley County,General,Medium hospitals,Parkview,41.157,-85.488
+51,Eskenazi,Indianapolis,Marion County,General,Very large hospitals,All other hospitals,39.768,-86.158
+53,IU Health Methodist,Indianapolis,Marion County,General,Very large hospitals,IU Health,39.768,-86.158
+54,Norton Scott,Scottsburg,Scott County,General,Small hospitals,Norton,38.686,-85.77
+55,St. Vincent Indianapolis,Indianapolis,Marion County,General,Very large hospitals,Ascension St. Vincent,39.768,-86.158
+57,Norton Clark,Jeffersonville,Clark County,General,Large hospitals,Norton,38.278,-85.737
+58,Parkview Noble,Kendallville,Noble County,General,Medium hospitals,Parkview,41.441,-85.265
+59,St. Vincent Kokomo,Kokomo,Howard County,General,Large hospitals,Ascension St. Vincent,40.486,-86.134
+60,Franciscan Lafayette East,Lafayette,Tippecanoe County,General,Large hospitals,Franciscan Health,40.417,-86.875
+62,Riley Children's,Indianapolis,Marion County,Children's,Very large hospitals,IU Health,39.768,-86.158
+63,Franciscan Indianapolis,Indianapolis,Marion County,General,Very large hospitals,Franciscan Health,39.768,-86.158
+64,Northwest Health La Porte,La Porte,LaPorte County,General,Large hospitals,Northwest Health,41.608,-86.714
+65,Witham Health Services,Lebanon,Boone County,General,Medium hospitals,All other hospitals,40.048,-86.469
+66,Greene County General,Linton,Greene County,General,Small hospitals,All other hospitals,39.035,-87.166
+67,Parkview Logansport,Logansport,Cass County,General,Medium hospitals,Parkview,40.754,-86.357
+68,Dupont,Fort Wayne,Allen County,General,Large hospitals,Lutheran Health Network,41.131,-85.129
+69,Parkview LaGrange,LaGrange,LaGrange County,General,Small hospitals,Parkview,41.642,-85.417
+70,King's Daughters',Madison,Jefferson County,General,Medium hospitals,Norton,38.736,-85.38
+71,Marion General,Marion,Grant County,General,Medium hospitals,All other hospitals,40.558,-85.659
+75,Community Bremen,Bremen,Marshall County,General,Small hospitals,All other hospitals,41.446,-86.148
+77,Franciscan Michigan City,Michigan City,LaPorte County,General,Large hospitals,Franciscan Health,41.708,-86.895
+79,Franciscan Mooresville,Mooresville,Morgan County,General,Medium hospitals,Franciscan Health,39.613,-86.374
+81,IU Health Ball Memorial,Muncie,Delaware County,General,Large hospitals,IU Health,40.193,-85.386
+82,Community Munster,Munster,Lake County,General,Very large hospitals,Powers Health,41.564,-87.513
+83,Parkview DeKalb,Auburn,DeKalb County,General,Medium hospitals,Parkview,41.367,-85.059
+84,St. Vincent Jennings,North Vernon,Jennings County,General,Small hospitals,Ascension St. Vincent,39.006,-85.624
+85,Henry Community Health,New Castle,Henry County,General,Medium hospitals,All other hospitals,39.929,-85.37
+87,Community Anderson,Anderson,Madison County,General,Large hospitals,Community Health Network,40.105,-85.68
+88,Dukes Memorial,Peru,Miami County,General,Small hospitals,Lutheran Health Network,40.754,-86.069
+89,Women's Hospital Newburgh,Newburgh,Warrick County,General,Large hospitals,Deaconess,37.944,-87.405
+90,Plymouth Medical Center,Plymouth,Marshall County,General,Small hospitals,All other hospitals,41.344,-86.31
+91,IU Health Jay,Portland,Jay County,General,Small hospitals,IU Health,40.434,-84.978
+92,Deaconess Gibson,Princeton,Gibson County,General,Small hospitals,Deaconess,38.355,-87.568
+93,Franciscan Rensselaer,Rensselaer,Jasper County,General,Small hospitals,Franciscan Health,40.937,-87.151
+94,Reid Health,Richmond,Wayne County,General,Large hospitals,Reid Health,39.829,-84.89
+95,St. Vincent Salem,Salem,Washington County,General,Small hospitals,Ascension St. Vincent,38.606,-86.101
+97,Woodlawn,Rochester,Fulton County,General,Small hospitals,All other hospitals,41.065,-86.216
+98,St. Vincent Seton Specialty,Indianapolis,Marion County,Long-term care,Small hospitals,Ascension St. Vincent,39.768,-86.158
+99,Johnson Memorial Health,Franklin,Johnson County,General,Medium hospitals,All other hospitals,39.481,-86.055
+100,Rush Memorial,Rushville,Rush County,General,Small hospitals,All other hospitals,39.609,-85.446
+101,Schneck Medical Center,Seymour,Jackson County,General,Medium hospitals,All other hospitals,38.959,-85.89
+102,Major Hospital,Shelbyville,Shelby County,General,Medium hospitals,All other hospitals,39.521,-85.777
+103,Memorial South Bend,South Bend,St. Joseph County,General,Very large hospitals,All other hospitals,41.683,-86.25
+105,Mishawaka Medical,Mishawaka,St. Joseph County,General,Large hospitals,All other hospitals,41.662,-86.159
+106,Sullivan County Community,Sullivan,Sullivan County,General,Small hospitals,All other hospitals,39.095,-87.406
+107,Perry County Memorial,Tell City,Perry County,General,Small hospitals,All other hospitals,37.951,-86.768
+108,Union Hospital Regional,Terre Haute,Vigo County,General,Medium hospitals,All other hospitals,39.467,-87.414
+109,Union,Terre Haute,Vigo County,General,Very large hospitals,All other hospitals,39.467,-87.414
+110,Hendricks Regional,Danville,Hendricks County,General,Large hospitals,All other hospitals,39.761,-86.526
+111,St. Vincent Heart Center,Indianapolis,Marion County,General,Medium hospitals,Ascension St. Vincent,39.768,-86.158
+113,Northwest Health Porter,Valparaiso,Porter County,General,Large hospitals,Northwest Health,41.473,-87.061
+114,Good Samaritan,Vincennes,Knox County,General,Large hospitals,All other hospitals,38.677,-87.529
+115,IU Health Tipton,Tipton,Tipton County,General,Small hospitals,IU Health,40.282,-86.041
+116,Parkview Wabash,Wabash,Wabash County,General,Medium hospitals,Parkview,40.798,-85.821
+117,Lutheran Kosciusko,Warsaw,Kosciusko County,General,Medium hospitals,Lutheran Health Network,41.238,-85.853
+119,Daviess Community,Washington,Daviess County,General,Medium hospitals,All other hospitals,38.659,-87.173
+120,St. Vincent Williamsport,Williamsport,Warren County,General,Small hospitals,Ascension St. Vincent,40.288,-87.294
+121,St. Vincent Randolph,Winchester,Randolph County,General,Small hospitals,Ascension St. Vincent,40.172,-84.981
+124,Riverview Health,Noblesville,Hamilton County,General,Medium hospitals,All other hospitals,40.046,-86.009
+125,Parkview Regional,Fort Wayne,Allen County,General,Very large hospitals,Parkview,41.131,-85.129
+126,Parkview Ortho,Fort Wayne,Allen County,General,Small hospitals,Parkview,41.131,-85.129
+128,Pulaski Memorial,Winamac,Pulaski County,General,Small hospitals,All other hospitals,41.051,-86.603
+129,Northwest Health-Starke,Knox,Starke County,General,Small hospitals,Northwest Health,41.296,-86.625
+133,Goshen Health,Goshen,Elkhart County,General,Large hospitals,All other hospitals,41.582,-85.834
+134,Baptist Health Floyd,New Albany,Floyd County,General,Very large hospitals,All other hospitals,38.286,-85.824
+136,IU Health White Memorial,Monticello,White County,General,Small hospitals,IU Health,40.745,-86.765
+137,Community South,Indianapolis,Marion County,General,Large hospitals,Community Health Network,39.768,-86.158
+138,Community East,Indianapolis,Marion County,General,Large hospitals,Community Health Network,39.768,-86.158
+139,Community North,Indianapolis,Marion County,General,Very large hospitals,Community Health Network,39.768,-86.158
+141,Valle Vista,Greenwood,Johnson County,Mental health,Medium hospitals,All other hospitals,39.614,-86.107
+142,Kindred Indianapolis,Indianapolis,Marion County,Long-term care,Small hospitals,All other hospitals,39.768,-86.158
+143,St. Vincent Carmel,Carmel,Hamilton County,General,Large hospitals,Ascension St. Vincent,39.978,-86.118
+146,St. Vincent Stress Center,Indianapolis,Marion County,Mental health,Medium hospitals,Ascension St. Vincent,39.768,-86.158
+151,Community Heart Shadeland,Indianapolis,Marion County,General,Medium hospitals,Community Health Network,39.768,-86.158
+152,IU Health West,Avon,Hendricks County,General,Large hospitals,IU Health,39.763,-86.4
+153,Wellstone,Jeffersonville,Clark County,Mental health,Medium hospitals,All other hospitals,38.278,-85.737
+154,OrthoIndy,Indianapolis,Marion County,General,Small hospitals,All other hospitals,39.768,-86.158
+155,IU Health North,Carmel,Hamilton County,General,Large hospitals,IU Health,39.978,-86.118
+158,Monroe,Bloomington,Monroe County,General,Medium hospitals,All other hospitals,39.165,-86.526
+160,Franciscan Munster,Munster,Lake County,General,Medium hospitals,Franciscan Health,41.564,-87.513
+162,IU Health Arnett,Lafayette,Tippecanoe County,General,Large hospitals,IU Health,40.417,-86.875
+166,Lutheran Orthopedic,Fort Wayne,Allen County,General,Medium hospitals,Lutheran Health Network,41.131,-85.129
+168,Unity Physicians,Mishawaka,St. Joseph County,General,Small hospitals,All other hospitals,41.662,-86.159
+169,Physicians' Medical,New Albany,Floyd County,General,Small hospitals,All other hospitals,38.286,-85.824
+170,IU Health Saxony,Fishers,Hamilton County,General,Medium hospitals,IU Health,39.956,-86.014
+171,St. Vincent Fishers,Fishers,Hamilton County,General,Medium hospitals,Ascension St. Vincent,39.956,-86.014
+172,Franciscan Carmel,Carmel,Hamilton County,General,Small hospitals,Franciscan Health,39.978,-86.118
+174,Franciscan Beacon,LaPorte,LaPorte County,General,Small hospitals,Franciscan Health,41.611,-86.723
+175,UChicago Crown Point,Crown Point,Lake County,General,Small hospitals,All other hospitals,41.417,-87.365
+176,Parkview Kosciusko,Warsaw,Kosciusko County,General,Medium hospitals,Parkview,41.238,-85.853
+177,Marion Health East,Gas City,Grant County,General,Small hospitals,All other hospitals,40.487,-85.613
+401,PAM Rehab North,New Albany,Floyd County,Rehab,Small hospitals,All other hospitals,38.286,-85.824
+402,PAM Rehab South,Clarksville,Clark County,Rehab,Medium hospitals,All other hospitals,38.297,-85.76
+419,Community Rehab West,Brownsburg,Hendricks County,Rehab,Small hospitals,Community Health Network,39.843,-86.398
+430,Franciscan Ortho Carmel,Carmel,Hamilton County,General,Small hospitals,Franciscan Health,39.978,-86.118
+439,Powers Rehab,Crown Point,Lake County,Rehab,Small hospitals,Powers Health,41.417,-87.365
+441,Deaconess Cross Pointe,Evansville,Vanderburgh County,Mental health,Medium hospitals,Deaconess,37.975,-87.556
+453,Southern Indiana Rehab,New Albany,Floyd County,Rehab,Small hospitals,All other hospitals,38.286,-85.824
+456,Michiana Behavioral,Plymouth,Marshall County,Mental health,Medium hospitals,All other hospitals,41.344,-86.31
+458,Bloomington Meadows,Bloomington,Monroe County,Mental health,Medium hospitals,All other hospitals,39.165,-86.526
+459,Rehab Hospital of Indiana,Indianapolis,Marion County,Rehab,Medium hospitals,All other hospitals,39.768,-86.158
+463,Kindred Indianapolis North,Indianapolis,Marion County,Long-term care,Small hospitals,All other hospitals,39.768,-86.158
+464,Select Specialty Evansville,Evansville,Vanderburgh County,Long-term care,Small hospitals,All other hospitals,37.975,-87.556
+470,Kindred Northwest Indiana,Hammond,Lake County,Long-term care,Small hospitals,All other hospitals,41.583,-87.5
+476,Parkview Behavioral,Fort Wayne,Allen County,Mental health,Medium hospitals,Parkview,41.131,-85.129
+477,Regency Northwest Indiana,East Chicago,Lake County,Long-term care,Small hospitals,All other hospitals,41.639,-87.455
+479,Regency Porter County,Portage,Porter County,Long-term care,Small hospitals,All other hospitals,41.576,-87.176
+485,AMG NW Indiana,Crown Point,Lake County,Long-term care,Small hospitals,All other hospitals,41.417,-87.365
+489,Lafayette Regional Rehab,Lafayette,Tippecanoe County,Rehab,Small hospitals,All other hospitals,40.417,-86.875
+490,Community Rehab North,Indianapolis,Marion County,Rehab,Medium hospitals,Community Health Network,39.768,-86.158
+493,AMG Central Indiana,Muncie,Delaware County,Long-term care,Small hospitals,All other hospitals,40.193,-85.386
+494,Rehab Northern Indiana,Mishawaka,St. Joseph County,Rehab,Small hospitals,All other hospitals,41.662,-86.159
+497,Community Rehab South,Greenwood,Johnson County,Rehab,Small hospitals,Community Health Network,39.614,-86.107
+498,Rehab Hospital at Carmel,Carmel,Hamilton County,Rehab,Small hospitals,All other hospitals,39.978,-86.118
+499,Bloomington Regional Rehab,Bloomington,Monroe County,Rehab,Small hospitals,All other hospitals,39.165,-86.526
+705,NW Indiana,Hammond,Lake County,General,Small hospitals,All other hospitals,41.583,-87.5
+710,Hendricks Brownsburg,Brownsburg,Hendricks County,General,Small hospitals,All other hospitals,39.843,-86.398
+724,Riverview Westfield,Westfield,Hamilton County,General,Small hospitals,All other hospitals,40.043,-86.127
+756,Deaconess Gateway,Newburgh,Warrick County,General,Very large hospitals,Deaconess,37.944,-87.405

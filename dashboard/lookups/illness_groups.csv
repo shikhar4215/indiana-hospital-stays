@@ -1,0 +1,348 @@
+APRDRG,PLAIN_NAME,BODY_SYSTEM
+1,Liver transplant,Transplants and long ventilation
+2,Heart or lung transplant,Transplants and long ventilation
+4,"Breathing tube 96+ hours, major surgery",Transplants and long ventilation
+5,Breathing tube 96+ hours,Transplants and long ventilation
+6,Pancreas transplant,Transplants and long ventilation
+7,"Bone marrow transplant, donor cells",Transplants and long ventilation
+8,"Bone marrow transplant, own cells",Transplants and long ventilation
+9,Heart-lung machine (ECMO),Transplants and long ventilation
+11,CAR T-cell therapy,Transplants and long ventilation
+20,Brain surgery after injury,Brain and nerves
+21,Brain surgery,Brain and nerves
+22,Brain shunt surgery,Brain and nerves
+23,Spinal cord surgery,Brain and nerves
+24,Neck artery surgery,Brain and nerves
+26,Other nerve surgery,Brain and nerves
+27,Other brain surgery,Brain and nerves
+29,Other brain vessel procedures,Brain and nerves
+30,Brain and neck artery procedures,Brain and nerves
+40,Spinal cord disorders,Brain and nerves
+41,Brain and nerve cancer,Brain and nerves
+42,"Dementia, Parkinson's and similar",Brain and nerves
+43,Multiple sclerosis and similar,Brain and nerves
+44,Stroke from bleeding,Brain and nerves
+45,Stroke from a blocked artery,Brain and nerves
+46,"Blocked brain artery, no stroke",Brain and nerves
+47,Mini-stroke (TIA),Brain and nerves
+48,Nerve disorders,Brain and nerves
+49,Bacterial brain infection,Brain and nerves
+50,Other brain infection,Brain and nerves
+51,Viral meningitis,Brain and nerves
+52,Confusion or reduced consciousness,Brain and nerves
+53,Seizures,Brain and nerves
+54,Migraine and headaches,Brain and nerves
+55,Head injury with bleeding or coma,Brain and nerves
+56,Brain bruise or skull fracture,Brain and nerves
+57,Concussion,Brain and nerves
+58,Other nervous system disorders,Brain and nerves
+59,Severe brain damage,Brain and nerves
+60,"Head injury, less severe",Brain and nerves
+73,Eye surgery,"Eyes, ears, nose and throat"
+82,Eye infections and disorders,"Eyes, ears, nose and throat"
+89,Major skull and face surgery,"Eyes, ears, nose and throat"
+91,Major head and neck surgery,"Eyes, ears, nose and throat"
+92,Face bone surgery,"Eyes, ears, nose and throat"
+95,Cleft lip and palate repair,"Eyes, ears, nose and throat"
+97,Tonsil surgery,"Eyes, ears, nose and throat"
+98,"Other ear, nose, throat surgery","Eyes, ears, nose and throat"
+110,Head and neck cancer,"Eyes, ears, nose and throat"
+111,Vertigo,"Eyes, ears, nose and throat"
+113,"Throat, sinus and cold infections","Eyes, ears, nose and throat"
+114,Dental disorders,"Eyes, ears, nose and throat"
+115,"Other ear, nose, throat problems","Eyes, ears, nose and throat"
+120,Major lung and chest surgery,Lungs and breathing
+121,Other lung and chest surgery,Lungs and breathing
+130,Lung disease on a ventilator 96+ hours,Lungs and breathing
+131,Cystic fibrosis,Lungs and breathing
+132,Lung disease from birth,Lungs and breathing
+133,Respiratory failure,Lungs and breathing
+134,Blood clot in the lung,Lungs and breathing
+135,Chest injury,Lungs and breathing
+136,Lung cancer,Lungs and breathing
+137,Serious lung infections,Lungs and breathing
+138,RSV and bronchiolitis,Lungs and breathing
+139,Pneumonia,Lungs and breathing
+140,COPD,Lungs and breathing
+141,Asthma,Lungs and breathing
+142,Lung scarring,Lungs and breathing
+143,Other lung problems,Lungs and breathing
+144,Breathing symptoms,Lungs and breathing
+145,Acute bronchitis,Lungs and breathing
+160,Heart defect repair,Heart and circulation
+161,Implanted heart pump,Heart and circulation
+162,"Heart valve surgery, complex",Heart and circulation
+163,Heart valve surgery,Heart and circulation
+165,"Heart bypass, complex",Heart and circulation
+166,Heart bypass,Heart and circulation
+167,Other heart and chest surgery,Heart and circulation
+169,Major abdominal artery surgery,Heart and circulation
+170,"Pacemaker, complex",Heart and circulation
+171,Pacemaker implant,Heart and circulation
+174,Heart stent after heart attack,Heart and circulation
+175,Heart stent,Heart and circulation
+176,Heart device replacement,Heart and circulation
+177,Heart device revision,Heart and circulation
+178,External heart pump,Heart and circulation
+179,Defibrillator implant,Heart and circulation
+180,Other artery and vein surgery,Heart and circulation
+181,Leg artery and vein surgery,Heart and circulation
+182,Upper body artery and vein surgery,Heart and circulation
+183,Heart valve by catheter,Heart and circulation
+190,Heart attack,Heart and circulation
+191,"Heart catheter test, artery disease",Heart and circulation
+192,"Heart catheter test, other conditions",Heart and circulation
+193,Heart infection,Heart and circulation
+194,Heart failure,Heart and circulation
+196,Cardiac arrest and shock,Heart and circulation
+197,Circulation disorders,Heart and circulation
+198,Angina and clogged arteries,Heart and circulation
+199,High blood pressure,Heart and circulation
+200,Heart valve disorders,Heart and circulation
+201,Irregular heartbeat,Heart and circulation
+203,Chest pain,Heart and circulation
+204,Fainting,Heart and circulation
+205,Heart muscle disease,Heart and circulation
+206,Heart device problems,Heart and circulation
+207,Other heart and circulation problems,Heart and circulation
+220,Major stomach surgery,Stomach and bowel
+222,Other stomach surgery,Stomach and bowel
+223,Other bowel surgery,Stomach and bowel
+224,Surgery for abdominal scar tissue,Stomach and bowel
+226,Anal surgery,Stomach and bowel
+227,"Hernia repair, abdominal wall",Stomach and bowel
+228,"Hernia repair, groin or navel",Stomach and bowel
+229,Other abdominal surgery,Stomach and bowel
+230,Major small bowel surgery,Stomach and bowel
+231,Major large bowel surgery,Stomach and bowel
+232,Reflux surgery,Stomach and bowel
+233,"Appendix removal, complex",Stomach and bowel
+234,Appendix removal,Stomach and bowel
+240,Digestive cancer,Stomach and bowel
+241,Ulcers and gastritis,Stomach and bowel
+242,Major esophagus disorders,Stomach and bowel
+243,Other esophagus disorders,Stomach and bowel
+244,Diverticulitis,Stomach and bowel
+245,Crohn's and colitis,Stomach and bowel
+246,Poor blood flow to the bowel,Stomach and bowel
+247,Bowel blockage,Stomach and bowel
+248,Serious bowel infections,Stomach and bowel
+249,"Stomach flu, nausea and vomiting",Stomach and bowel
+251,Abdominal pain,Stomach and bowel
+252,Digestive device problems,Stomach and bowel
+253,Bleeding in the gut,Stomach and bowel
+254,Other digestive problems,Stomach and bowel
+260,Major pancreas and liver surgery,"Liver, gallbladder and pancreas"
+261,Bile duct surgery,"Liver, gallbladder and pancreas"
+263,Gallbladder removal,"Liver, gallbladder and pancreas"
+264,Other liver and pancreas surgery,"Liver, gallbladder and pancreas"
+279,Severe liver failure,"Liver, gallbladder and pancreas"
+280,Alcoholic liver disease,"Liver, gallbladder and pancreas"
+281,Liver and pancreas cancer,"Liver, gallbladder and pancreas"
+282,Pancreatitis,"Liver, gallbladder and pancreas"
+283,Other liver disease,"Liver, gallbladder and pancreas"
+284,Gallbladder disease,"Liver, gallbladder and pancreas"
+299,"Spinal fusion, several levels, front and back","Bones, joints and spine"
+300,"Spinal fusion, one level, front and back","Bones, joints and spine"
+303,Spinal fusion for curvature,"Bones, joints and spine"
+304,"Spinal fusion, back","Bones, joints and spine"
+305,Leg amputation,"Bones, joints and spine"
+308,Hip and thigh fracture repair,"Bones, joints and spine"
+309,Other hip and thigh surgery,"Bones, joints and spine"
+310,Spinal disc surgery,"Bones, joints and spine"
+312,"Skin graft, muscle and bone","Bones, joints and spine"
+313,Knee and lower leg surgery,"Bones, joints and spine"
+314,Foot and toe surgery,"Bones, joints and spine"
+315,Shoulder and arm surgery,"Bones, joints and spine"
+316,Hand and wrist surgery,"Bones, joints and spine"
+317,Tendon and muscle surgery,"Bones, joints and spine"
+320,Other bone and muscle surgery,"Bones, joints and spine"
+321,Neck and other spinal fusion,"Bones, joints and spine"
+322,Shoulder or elbow replacement,"Bones, joints and spine"
+323,"Hip replacement, urgent or complex","Bones, joints and spine"
+324,"Hip replacement, planned","Bones, joints and spine"
+325,"Knee replacement, urgent or complex","Bones, joints and spine"
+326,"Knee replacement, planned","Bones, joints and spine"
+340,Broken thigh bone,"Bones, joints and spine"
+341,Broken pelvis or hip dislocation,"Bones, joints and spine"
+342,Other broken bones,"Bones, joints and spine"
+343,Bone cancer,"Bones, joints and spine"
+344,Bone and joint infection,"Bones, joints and spine"
+346,Connective tissue disease,"Bones, joints and spine"
+347,Back and neck problems,"Bones, joints and spine"
+349,Joint and bone device problems,"Bones, joints and spine"
+351,Other bone and muscle problems,"Bones, joints and spine"
+361,Skin graft,Skin and breast
+362,Breast removal,Skin and breast
+363,Breast surgery,Skin and breast
+364,Other skin surgery,Skin and breast
+380,Skin ulcers,Skin and breast
+381,Major skin disorders,Skin and breast
+382,Breast cancer,Skin and breast
+383,Cellulitis and skin infections,Skin and breast
+384,Wounds and bruises,Skin and breast
+385,Other skin and breast disorders,Skin and breast
+401,Adrenal surgery,"Diabetes, nutrition and hormones"
+403,Weight-loss surgery,"Diabetes, nutrition and hormones"
+404,Thyroid surgery,"Diabetes, nutrition and hormones"
+405,Other hormone and metabolism surgery,"Diabetes, nutrition and hormones"
+420,Diabetes,"Diabetes, nutrition and hormones"
+421,Malnutrition,"Diabetes, nutrition and hormones"
+422,Dehydration,"Diabetes, nutrition and hormones"
+423,Inherited metabolism disorders,"Diabetes, nutrition and hormones"
+424,Other hormone disorders,"Diabetes, nutrition and hormones"
+425,Electrolyte problems,"Diabetes, nutrition and hormones"
+426,Sodium imbalance,"Diabetes, nutrition and hormones"
+427,Thyroid disorders,"Diabetes, nutrition and hormones"
+428,Genetic disorders,"Diabetes, nutrition and hormones"
+440,Kidney transplant,Kidneys and bladder
+441,Major bladder surgery,Kidneys and bladder
+442,Kidney cancer surgery,Kidneys and bladder
+443,Kidney surgery,Kidneys and bladder
+444,Dialysis access surgery,Kidneys and bladder
+445,Other bladder surgery,Kidneys and bladder
+446,Urethra procedures,Kidneys and bladder
+447,Other kidney surgery,Kidneys and bladder
+448,Other kidney procedures,Kidneys and bladder
+461,Kidney and bladder cancer,Kidneys and bladder
+462,Kidney inflammation,Kidneys and bladder
+463,Kidney and urinary tract infections,Kidneys and bladder
+465,Kidney stones,Kidneys and bladder
+466,Urinary device problems,Kidneys and bladder
+468,Other kidney and urinary problems,Kidneys and bladder
+469,Acute kidney injury,Kidneys and bladder
+470,Chronic kidney disease,Kidneys and bladder
+480,Major male pelvic surgery,Reproductive system
+482,Prostate surgery through the urethra,Reproductive system
+483,Male genital surgery,Reproductive system
+484,Other male reproductive surgery,Reproductive system
+485,Prostate removal,Reproductive system
+500,Male reproductive cancer,Reproductive system
+501,Male reproductive problems,Reproductive system
+510,Major gynecologic cancer surgery,Reproductive system
+511,Gynecologic cancer surgery,Reproductive system
+512,Uterus cancer surgery,Reproductive system
+513,Gynecologic surgery,Reproductive system
+514,Pelvic repair surgery,Reproductive system
+517,"D&C, not pregnancy",Reproductive system
+518,Other female reproductive surgery,Reproductive system
+519,Fibroid surgery,Reproductive system
+520,Unknown (code 520),Reproductive system
+530,Female reproductive cancer,Reproductive system
+531,Pelvic infections,Reproductive system
+532,Menstrual and similar disorders,Reproductive system
+539,C-section with sterilization,Pregnancy and birth
+540,C-section,Pregnancy and birth
+541,Vaginal delivery with sterilization,Pregnancy and birth
+542,Vaginal delivery with a procedure,Pregnancy and birth
+543,Pregnancy loss with procedure,Pregnancy and birth
+547,Pregnancy surgery before birth,Pregnancy and birth
+548,After-birth surgery,Pregnancy and birth
+560,Vaginal delivery,Pregnancy and birth
+561,After-birth problems,Pregnancy and birth
+564,"Pregnancy loss, no procedure",Pregnancy and birth
+566,Pregnancy problems before birth,Pregnancy and birth
+580,"Newborn moved to another hospital, born elsewhere",Newborns
+581,Newborn moved to another hospital,Newborns
+583,Newborn on ECMO,Newborns
+588,Newborn < 1500g with major procedure,Newborns
+589,"Newborn < 500g, or birth weight 500-999g and age <24 wks",Newborns
+591,Newborn 500-749g without major procedure,Newborns
+593,Newborn 750-999g without major procedure,Newborns
+602,Newborn 1000-1249g with breathing distress,Newborns
+603,Newborn 1000-1249g with or without significant condition,Newborns
+607,Newborn 1250-1499g with breathing distress,Newborns
+608,Newborn 1250-1499g with or without significant condition,Newborns
+609,Newborn 1500-2499g with major procedure,Newborns
+611,Newborn 1500-1999g with major anomaly,Newborns
+612,Newborn 1500-1999g with breathing distress,Newborns
+613,Newborn 1500-1999g with congenital/perinatal infection,Newborns
+614,Newborn 1500-1999g with or without other significant condition,Newborns
+621,Newborn 2000-2499g with major anomaly,Newborns
+622,Newborn 2000-2499g with breathing distress,Newborns
+623,Newborn 2000-2499g with congenital/perinatal infection,Newborns
+625,Newborn 2000-2499g with other significant condition,Newborns
+626,"Smaller newborn, healthy or minor problem",Newborns
+630,Newborn > 2499g with major cardiovascular procedure,Newborns
+631,Newborn > 2499g with other major procedure,Newborns
+633,Newborn with major birth defect,Newborns
+634,Newborn with breathing distress,Newborns
+636,Newborn with infection,Newborns
+639,"Newborn, other significant condition",Newborns
+640,Healthy newborn or minor problem,Newborns
+650,Spleen surgery,Blood and cancer
+651,Other blood-related surgery,Blood and cancer
+660,Major blood and immune disorders,Blood and cancer
+661,Clotting disorders,Blood and cancer
+662,Sickle cell crisis,Blood and cancer
+663,Anemia and other blood disorders,Blood and cancer
+680,"Major cancer surgery, blood and lymph",Blood and cancer
+681,"Other cancer surgery, blood and lymph",Blood and cancer
+690,Acute leukemia,Blood and cancer
+691,Lymphoma and myeloma,Blood and cancer
+692,Radiation therapy,Blood and cancer
+694,Other blood and lymph cancers,Blood and cancer
+695,Chemotherapy for acute leukemia,Blood and cancer
+696,Other chemotherapy,Blood and cancer
+710,Infection that needed surgery,Infections
+711,"Infection after surgery, needing surgery",Infections
+720,Septicemia (sepsis),Infections
+721,Infection after surgery or injury,Infections
+722,Fever,Infections
+723,Viral illness,Infections
+724,Other infections,Infections
+740,Mental illness with surgery,Mental health
+750,Schizophrenia and psychosis,Mental health
+751,Depression,Mental health
+752,Personality disorders,Mental health
+753,Bipolar disorder,Mental health
+754,Mild depression,Mental health
+755,Adjustment disorders,Mental health
+756,Severe anxiety and stress,Mental health
+757,Mental illness from a physical cause,Mental health
+758,Impulse control and behavior disorders,Mental health
+759,Eating disorders,Mental health
+760,Other mental health conditions,Mental health
+761,Schizoaffective disorder,Mental health
+762,Obsessive compulsive disorder,Mental health
+770,"Drug or alcohol use, left early",Alcohol and drugs
+772,Drug or alcohol rehab,Alcohol and drugs
+773,Opioid use disorder,Alcohol and drugs
+774,Cocaine use disorder,Alcohol and drugs
+775,Alcohol use disorder,Alcohol and drugs
+776,Other drug use disorder,Alcohol and drugs
+792,Major surgery for a treatment complication,"Injuries, burns and poisoning"
+793,Surgery for a treatment complication,"Injuries, burns and poisoning"
+794,Minor surgery for a treatment complication,"Injuries, burns and poisoning"
+810,Bleeding after treatment,"Injuries, burns and poisoning"
+811,Allergic reactions,"Injuries, burns and poisoning"
+812,Medicine poisoning,"Injuries, burns and poisoning"
+813,Other treatment complications,"Injuries, burns and poisoning"
+815,Other injury and poisoning,"Injuries, burns and poisoning"
+816,"Poisoning, not medicine","Injuries, burns and poisoning"
+817,Self-harm,"Injuries, burns and poisoning"
+841,"Major burns, skin graft","Injuries, burns and poisoning"
+842,Burns with skin graft,"Injuries, burns and poisoning"
+843,Major burns,"Injuries, burns and poisoning"
+844,Partial burns,"Injuries, burns and poisoning"
+850,Surgery during rehab or aftercare,"Rehab, aftercare and symptoms"
+851,Gender-related surgery,"Rehab, aftercare and symptoms"
+860,Rehabilitation,"Rehab, aftercare and symptoms"
+861,Symptoms without a clear diagnosis,"Rehab, aftercare and symptoms"
+862,Aftercare and recovery,"Rehab, aftercare and symptoms"
+863,Newborn aftercare,"Rehab, aftercare and symptoms"
+864,Hospice and palliative care,"Rehab, aftercare and symptoms"
+890,"HIV, several major conditions",Infections
+891,"HIV, major condition",Infections
+892,"HIV, major condition (older code)",Infections
+893,"HIV, several conditions (older code)",Infections
+894,HIV,Infections
+910,"Brain surgery, multiple injuries","Injuries, burns and poisoning"
+911,"Major surgery, multiple injuries","Injuries, burns and poisoning"
+912,"Bone surgery, multiple injuries","Injuries, burns and poisoning"
+930,Multiple serious injuries,"Injuries, burns and poisoning"
+950,Major surgery unrelated to diagnosis,Could not be grouped
+951,Surgery unrelated to diagnosis,Could not be grouped
+952,Minor surgery unrelated to diagnosis,Could not be grouped
+955,Invalid diagnosis code,Could not be grouped
+956,Could not be grouped,Could not be grouped

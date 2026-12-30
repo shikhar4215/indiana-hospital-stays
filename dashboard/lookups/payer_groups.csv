@@ -1,0 +1,13 @@
+PAYOR1,PAYER_NAME,PLAN_KIND
+1,Traditional Medicare,Not a private plan
+2,Medicare Advantage,Medicare Advantage
+3,Medicaid Fee for Service,Not a private plan
+4,Medicaid Managed Care,Medicaid
+5,Medicaid HIP,Medicaid
+6,Medicaid Out of State,Not a private plan
+7,Anthem Commercial,Commercial
+8,Other Commercial,Commercial
+9,Workers Compensation,Not a private plan
+10,Other Federal Government,Not a private plan
+11,Self Pay,Not a private plan
+12,No Charge,Not a private plan
