@@ -1,4 +1,3 @@
-
 # Indiana Hospital Stays 2025: Where Do Patients Stay Longer Than Expected?
 
 **Status:** in progress. Data cleaning is done and the SQL analysis is next.
@@ -84,7 +83,11 @@ No rows are deleted, so the totals always match the state's file.
 
 ## Key findings
 
-*TBD*
+**Recommendation:** start with Medicare Advantage patients at Methodist Hospitals, Southlake Campus. They stay about 2.4 days longer than the state average for the same illness and severity, across 2,824 stays. Insurers with Medicaid plans should also ask Michiana Behavioral Health about its long Medicaid stays.
+
+The data shows where stays run long, not why or what they cost.
+
+See [docs/Findings.md](docs/Findings.md) for every result, with its query and limitations.
 
 ## Recommendations
 
