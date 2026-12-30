@@ -2,14 +2,23 @@
 
 **Main question:** Which Indiana hospitals should a private insurer work with first to shorten long stays, based on extra inpatient days in 2025 compared with the state average for the same illness and severity?
 
-Every number here comes from a query saved in this repo.
+Every number here comes from a query or notebook saved in this repo.
+
+## Recommendations
+
+**Main: start with Southlake's Medicare Advantage patients, and review septicemia, heart failure and acute kidney injury stays first.** These patients stay about 2.4 days longer than the state average for the same illness and severity, across 2,824 stays (finding 05). For septicemia the gap is 5.62 days per stay (finding 12). The data doesn't show why, so the insurer should review cases with the hospital before changing anything.
+
+**Add-on, for insurers with Medicaid plans: ask Michiana Behavioral Health about its long Medicaid stays.** It has the most extra Medicaid days in the state: 6,256 across 865 stays (finding 11). Most of them come from 187 Medicaid Managed Care stays, which average about 41 days (finding 05). It may run a long-stay program, which this data can't show, so find that out before treating it as a problem.
+
+**Why not the largest total?** Ascension St. Vincent has the most extra days (12,282), but it is also the largest of the five hospitals and runs only 0.53 days over per stay (finding 02). It is the next place to look.
 
 ## Summary
 
 - **Four general hospitals have the most extra days:** Ascension St. Vincent Indianapolis, IU Health Methodist, Methodist Hospitals Southlake and IU Health University. Together they have 39,815 extra days.
-- **Southlake stands out for its size.** It has 1.56 extra days per stay, the highest of the four.
+- **Southlake has the most per stay** of the four, at 1.56 extra days.
 - **Medicare Advantage is the largest part.** It makes up about 60% of the extra days at these four hospitals, from 39% of the stays.
-- **Michiana Behavioral Health is reported separately** because it is a mental health hospital. It used twice the expected days.
+- **Across the state, Medicare Advantage patients stay about 0.37 days longer** than similar Traditional Medicare patients. This is very unlikely to be chance (p < 0.001).
+- **Michiana is reported separately** because it is a mental health hospital. It used twice the expected days.
 - **Main limitation:** the data shows where stays run longer than expected, not why or what they cost the insurer.
 
 ## How to read the numbers
@@ -113,7 +122,7 @@ Medicare Advantage stays run 2.43 days over normal. The other groups are between
 
 ![Bar chart of extra days at Michiana by payer group](../images/michiana_by_payer.png)
 
-187 Medicaid Managed Care stays account for 6,159 of its 8,271 extra days (about 74%).
+187 Medicaid Managed Care stays account for 6,159 of its 8,271 extra days (about 74%). They average about 41 days each.
 
 **Check:** comparing with all private patients instead (version A) gives the same main story.
 
@@ -211,3 +220,25 @@ Medicaid Managed Care and Medicaid HIP stays only, compared with the state avera
 - The best place to start depends on which plans the insurer sells.
 
 **Limitation:** the data shows the payer group, not the insurance company. It can't show how many of these stays belong to any one insurer.
+
+---
+
+## 12. Septicemia is the top Medicare Advantage problem at both Southlake and IU Health Methodist, but it runs longer at Southlake
+
+*Query: `sql/12_medicare_advantage_illnesses.sql`*
+
+Medicare Advantage stays only, compared with the state average for the same Medicare Advantage patients. Illnesses with 30 or more stays at the hospital.
+
+| Hospital | Illness | Stays | Extra days | Extra per stay |
+| --- | --- | ---: | ---: | ---: |
+| Southlake | Septicemia | 151 | 849 | 5.62 |
+| Southlake | Heart failure | 229 | 450 | 1.96 |
+| Southlake | Acute kidney injury | 101 | 326 | 3.23 |
+| IU Health Methodist | Septicemia | 428 | 973 | 2.27 |
+| IU Health Methodist | Cardiac catheterization for non-coronary conditions | 115 | 593 | 5.16 |
+| IU Health Methodist | Infections with an operating room procedure | 110 | 277 | 2.52 |
+
+- Septicemia is number 1 at both, but runs 5.62 days over normal per stay at Southlake, compared with 2.27 at IU Health Methodist.
+- Southlake's top three add up to 1,625 of its 6,865 Medicare Advantage extra days (about 24%). The rest is spread over many illnesses.
+
+**Limitation:** this shows which illnesses to review first, not why those stays run long.
