@@ -1,0 +1,6 @@
+SEVERITY,SEVERITY_NAME
+0,Not graded
+1,Minor
+2,Moderate
+3,Major
+4,Extreme
